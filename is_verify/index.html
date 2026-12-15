@@ -159,9 +159,9 @@ given one more thing to go on.</p>
 <tr><th>With the conversation</th>
     <td>Now you have read the conversation and heard the run-up, but
         <b>not the line itself</b>. Pick again. This is the one that matters
-        most: it asks whether the conversation tells you which word of the line should be stressed.</td></tr>
+        most: it asks whether the conversation tells you which word of the line should be stressed most.</td></tr>
 <tr><th>With the recording</th>
-    <td>Now you hear the line. Pick again, for the word the speaker actually stressed.</td></tr>
+    <td>Now you hear the line. Pick again, for the word the speaker actually stressed most.</td></tr>
 </table>
 
 <p>The three answers together say something no single question could. If the first task
@@ -170,6 +170,8 @@ needed. If the second lands on it and the first did not, the conversation suppli
 &mdash; which is the whole premise of this benchmark. If the third disagrees with
 the second, the speaker did something the conversation did not lead you to expect.</p>
 
+<h3>More than one word stressed</h3>
+<p>A line can stress more than one word. Pick the one stressed <b>most strongly</b>. If two seem equally strong and you cannot tell which is stronger, pick the one you think matters more here and mark <b>Low</b>. Do not use <b>None of these</b> just because a second word is also stressed.</p>
 <h3>So, three things to avoid</h3>
 <p><b>Do not try to be right on the first task.</b> A careful guess and a wild guess
 count the same.</p>
@@ -517,10 +519,10 @@ const TASKS=[
    do:"Read the sentence. Guess which word the speaker should stress.",
    has:"You have the words and nothing else."},
   {name:"With the conversation",
-   do:"Read and listen to the conversation. Now say which word should be stressed.",
+   do:"Read and listen to the conversation. Now say which word should be stressed most.",
    has:"You have the conversation. You will NOT hear the sentence yet."},
   {name:"With the recording",
-   do:"Listen to the sentence. Say which word the speaker stressed.",
+   do:"Listen to the sentence. Say which word the speaker stressed most.",
    has:"You have everything: the conversation, and now the sentence itself."},
 ];
 
@@ -599,7 +601,7 @@ function render(){
       + `<p class="hint" style="margin:16px 0 4px">The sentence to judge, said next by
            <b>${esc(t.target_speaker||"one speaker")}</b>:</p>`
       + lineBlock(t)
-      + optBlock(p,"b","Knowing all that &mdash; which word should be stressed?",
+      + optBlock(p,"b","Knowing all that &mdash; which word should be stressed most?",
           "Answer what the conversation points to, not what you suspect the "
           +"person actually did.");
   }
@@ -611,7 +613,7 @@ function render(){
       + lineBlock(t)
       + `<p class="hint" style="margin:12px 0 4px">How they said it:</p>
       <audio id="audt" controls preload="none" src="audio/${esc(t.target_clip)}"></audio>`
-      + optBlock(p,"c","Listening to how they said it &mdash; which word did they stress?",
+      + optBlock(p,"c","Listening to how they said it &mdash; which word did they stress most?",
           "Keep your last answer or change it &mdash; both are useful.")
       + (r.c===NONE?`<div style="margin-top:10px">
           <p class="ask" style="font-size:14.5px">None of these fit &mdash; what was it, in your words? <b>(required)</b></p>
