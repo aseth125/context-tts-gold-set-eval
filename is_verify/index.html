@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The point of the line &mdash; ContextTTS — Does it need the conversation?</title>
+<title>Which word is stressed &mdash; ContextTTS — Does it need the conversation?</title>
 <style>
   :root{--bg:#fbfbfa;--fg:#1a1a19;--mut:#6b6b68;--line:#e3e3e0;--acc:#2b6cb0;--warn:#c05621;
         --yes:#2f855a;--no:#c53030}
@@ -140,14 +140,12 @@
 <p>Everything here is a <b>real recording of a real person</b>. Nothing is
 synthetic and nothing is being scored for quality.</p>
 
-<p>Each item gives you the same three or four short descriptions of <b>what the speaker is mainly telling the listener with the line</b>
-&mdash; three to six words each, like
-<i>Which wine it was</i>, <i>Who did the buying</i>, <i>How they got there</i>.
-One of the three or four is what the speaker actually does &mdash; or, if truly none fit,
+<p>Each item gives you the same three or four <b>words or short phrases taken from the line itself</b>, like
+<i>the Northern Lights</i>, <i>first time</i>, <i>seen</i>.
+One of them is the word the speaker should stress &mdash; or, if truly none fit,
 pick <b>None of these</b> and (on the last task) say what it was.</p>
 
-<p class="muted">None of them names anything from the conversation, and all
-three or four are meant to be a reading the written sentence could plausibly have &mdash;
+<p class="muted">All of them are words a reader could plausibly stress in the written sentence alone &mdash;
 so that the first task is a real guess rather than a lottery.</p>
 
 <p style="font-size:16px"><b>You pick three times</b>, and each time you are
@@ -161,10 +159,9 @@ given one more thing to go on.</p>
 <tr><th>With the conversation</th>
     <td>Now you have read the conversation and heard the run-up, but
         <b>not the line itself</b>. Pick again. This is the one that matters
-        most: it asks whether the conversation tells you which part of the line is its main point.</td></tr>
+        most: it asks whether the conversation tells you which word of the line should be stressed.</td></tr>
 <tr><th>With the recording</th>
-    <td>Now you hear the line. Pick again, for what the speaker actually
-        makes the main point.</td></tr>
+    <td>Now you hear the line. Pick again, for the word the speaker actually stressed.</td></tr>
 </table>
 
 <p>The three answers together say something no single question could. If the first task
@@ -223,9 +220,9 @@ and they are acted on.</p>
 
 <!-- ══════════════════ GATE ══════════════════ -->
 <div id="gate" style="max-width:620px;margin:60px auto;padding:0 20px">
-  <h1 style="font-size:24px;margin-bottom:4px">The point of the line &mdash; does it need the conversation?</h1>
+  <h1 style="font-size:24px;margin-bottom:4px">Which word is stressed &mdash; does it need the conversation?</h1>
   <p class="muted"><span id="gateN">&mdash;</span> real recordings in your set. Three picks each.</p>
-  <p>You get three or four short descriptions of what the speaker is mainly telling the listener with a line. You pick one from
+  <p>You get three or four words or short phrases from a line. You pick one from
      the written sentence alone, then again once you have heard the
      conversation, then again once you have heard the line itself.</p>
   <p><button class="link" onclick="showGuide()">Read the guidelines</button>
@@ -517,13 +514,13 @@ function optBlock(p,phase,ask,hint){
 // have in front of you, which is the only thing that differs between them.
 const TASKS=[
   {name:"Just the sentence",
-   do:"Read the sentence. Guess what the main point is.",
+   do:"Read the sentence. Guess which word the speaker should stress.",
    has:"You have the words and nothing else."},
   {name:"With the conversation",
-   do:"Read and listen to the conversation. Now say what the main point of the line is.",
+   do:"Read and listen to the conversation. Now say which word should be stressed.",
    has:"You have the conversation. You will NOT hear the sentence yet."},
   {name:"With the recording",
-   do:"Listen to the sentence. Say what the speaker makes the main point.",
+   do:"Listen to the sentence. Say which word the speaker stressed.",
    has:"You have everything: the conversation, and now the sentence itself."},
 ];
 
@@ -593,7 +590,7 @@ function render(){
     body=`
       ${lineBlock(t, `Spoken by ${esc(t.target_speaker||"one speaker")} somewhere in
          a real conversation. You will see who else is in it on the next task.`)}`
-      + optBlock(p,"a","What is the main point here?",
+      + optBlock(p,"a","Which word would you stress?",
           "You cannot know yet &mdash; that is the point. Go with your gut.");
   }
 
@@ -602,7 +599,7 @@ function render(){
       + `<p class="hint" style="margin:16px 0 4px">The sentence to judge, said next by
            <b>${esc(t.target_speaker||"one speaker")}</b>:</p>`
       + lineBlock(t)
-      + optBlock(p,"b","Knowing all that &mdash; what is the main point of the line?",
+      + optBlock(p,"b","Knowing all that &mdash; which word should be stressed?",
           "Answer what the conversation points to, not what you suspect the "
           +"person actually did.");
   }
@@ -614,7 +611,7 @@ function render(){
       + lineBlock(t)
       + `<p class="hint" style="margin:12px 0 4px">How they said it:</p>
       <audio id="audt" controls preload="none" src="audio/${esc(t.target_clip)}"></audio>`
-      + optBlock(p,"c","Listening to how they said it &mdash; what are they making the main point?",
+      + optBlock(p,"c","Listening to how they said it &mdash; which word did they stress?",
           "Keep your last answer or change it &mdash; both are useful.")
       + (r.c===NONE?`<div style="margin-top:10px">
           <p class="ask" style="font-size:14.5px">None of these fit &mdash; what was it, in your words? <b>(required)</b></p>
@@ -806,7 +803,7 @@ function exportCsv(){
   const csv=[cols.join(",")].concat(
     rows.map(r=>cols.map(c=>csvCell(r[c])).join(","))).join("\n");
   dl(new Blob(["﻿"+csv],{type:"text/csv;charset=utf-8"}),
-     `ctts_isqverify_${SET()}_${AID}.csv`);
+     `ctts_iswverify_${SET()}_${AID}.csv`);
   const n=realPages().filter(pageDone).length;
   toast(`Exported ${n} of ${realPages().length} complete.`);
 }
