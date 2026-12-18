@@ -1,0 +1,8287 @@
+[
+ {
+  "trial_id": "civ000",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "ex01",
+    "text": "Hey, yo, what's your fucking problem?"
+   },
+   {
+    "speaker": "ex03",
+    "text": "my problem apparently is you because you'd be just slamming on your brakes out of nowhere without any warning and"
+   },
+   {
+    "speaker": "ex01",
+    "text": "Oh, I'm slamming on my brakes. At least I have eyes. What did you have? Do you have like sunglasses on that are tinted 50 hundred million percent? What's your fucking deal, dude? You hit the back of my car."
+   },
+   {
+    "speaker": "ex03",
+    "text": "Yeah, well, my sunglasses don't, uh, correct for the fact that you were driving, like, like, 20 miles an hour in the 30-mile zone, so..."
+   }
+  ],
+  "context_clip": "f54b6f3e9fb6.opus",
+  "target_clip": "e992342e2055.opus",
+  "target_text": "Oh, so you sped up into me. Is that the story? Is that the story?",
+  "target_speaker": "ex01",
+  "options": [
+   "asking for their version",
+   "suddenly piecing it together",
+   "playfully ribbing a friend",
+   "sarcastically rejecting their excuse"
+  ],
+  "practice": true
+ },
+ {
+  "trial_id": "cv2_001",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "It's like African themed with like drums and like Sambo or like different like."
+   },
+   {
+    "speaker": "B",
+    "text": "It's like African themed with like drums and like Sambo or like different like."
+   },
+   {
+    "speaker": "B",
+    "text": "It's like African themed with like drums and like Sambo or like different like."
+   },
+   {
+    "speaker": "B",
+    "text": "It's like African themed with like drums and like Sambo or like different like."
+   },
+   {
+    "speaker": "B",
+    "text": "Indigenous African type music, island music."
+   },
+   {
+    "speaker": "A",
+    "text": "Wow."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I've never seen it."
+   },
+   {
+    "speaker": "A",
+    "text": "I got to look that up because like I said, I got to definitely revisit Pinterest. I am going to look at that because it sounds like fun. I like colorful and I like to dance, stuff like that."
+   },
+   {
+    "speaker": "B",
+    "text": "Yes."
+   },
+   {
+    "speaker": "B",
+    "text": "And also, too, like on YouTube, if you look on there, any type in like Jamaica carnival music or Brazil carnival music or something like that, or even Latin America carnival music, you'll get some like good techno beats, like"
+   },
+   {
+    "speaker": "B",
+    "text": "good like cultural music and stuff like that."
+   },
+   {
+    "speaker": "B",
+    "text": "It sounds different."
+   },
+   {
+    "speaker": "B",
+    "text": "It's just a whole different energy, a different vibe and things like that."
+   }
+  ],
+  "context_clip": "3ef4347a4e33.opus",
+  "target_clip": "ff73240c7440.opus",
+  "target_text": "It does. It sounds fun.",
+  "target_speaker": "A",
+  "options": [
+   "Agreeing enthusiastically",
+   "Acknowledging, just following along",
+   "Sarcastic",
+   "Agreeing reluctantly"
+  ]
+ },
+ {
+  "trial_id": "cv2_002",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Oh, okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Um..."
+   },
+   {
+    "speaker": "B",
+    "text": "I bought... I got some really nice sweaters for the for the winter time frame, so i would say that's on the good side."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I love fall clothes. Everybody looks good in fall clothes."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah. One time I had visited New York and this was a long time ago. And, um, of course, I was expecting it to see snow and all that stuff, but it didn't snow while we were there. It was just regular. It was cool because it was December, but it didn't snow or anything like that. So, yeah."
+   }
+  ],
+  "context_clip": "dab58f284a56.opus",
+  "target_clip": "84a72a285107.opus",
+  "target_text": "Have you never seen it snow in Florida?",
+  "target_speaker": "A",
+  "options": [
+   "Teasing playfully",
+   "Asking a genuine question",
+   "Asking in disbelief",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_003",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "You know, if we're honest, for real, and I mean, I know there's, there are things that we can say, no, no, I can't ever vote for that."
+   },
+   {
+    "speaker": "A",
+    "text": "So I get that people have that extreme."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "But if we're truly honest."
+   },
+   {
+    "speaker": "A",
+    "text": "Neither of those parties are actually trying to make it better for you and me."
+   },
+   {
+    "speaker": "B",
+    "text": "Nope."
+   },
+   {
+    "speaker": "A",
+    "text": "Neither of them."
+   },
+   {
+    "speaker": "A",
+    "text": "It is insane."
+   },
+   {
+    "speaker": "A",
+    "text": "Neither of them are trying to fix it."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "They're not."
+   },
+   {
+    "speaker": "A",
+    "text": "Because if they were, they could have fixed a bunch of things by now."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean, it's just like the whole social media."
+   },
+   {
+    "speaker": "B",
+    "text": "It's just a never-ending. It's just never-ending fights. It's just they don't, they will not, there's nothing going to be there that's going to satisfy ESI. That's the ugly truth."
+   },
+   {
+    "speaker": "A",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "6caede862b7d.opus",
+  "target_clip": "5e6f151b5cfe.opus",
+  "target_text": "And they don't want to fix it.",
+  "target_speaker": "A",
+  "options": [
+   "Asking in disbelief",
+   "Suddenly realising",
+   "Insisting emphatically",
+   "Brushing it off, dismissive"
+  ]
+ },
+ {
+  "trial_id": "cv2_004",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "You know, I guess that would be like my husband because, you know, I'm Asian. So, and so whenever he came over to my parents, he would just sit there, nod and enjoy the food because everything just went by him."
+   },
+   {
+    "speaker": "B",
+    "text": "So, so that's really nice. But I,"
+   },
+   {
+    "speaker": "A",
+    "text": "Did he ever try to learn any of your native language?"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, yeah, he knows a little bit. He just speaks a different dialect."
+   },
+   {
+    "speaker": "B",
+    "text": "But, you know, for fear of like saying the wrong thing, he just smiled and ate the food. And plus, when you're Asian, if you eat the food, the mothers are happy. So that's all you need to do. And I'm sure Mexicans are like that, I'm sure, like that too, right? It's all about the food."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Grandma does make some really good food, too. So I'm always happy to go over there."
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, that's right."
+   },
+   {
+    "speaker": "B",
+    "text": "So it looks like we're winding down."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah. Well, I had a great chat with you. Thank you so much."
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, and I learned something today. I'm going to have to look into this slow immersion learning."
+   }
+  ],
+  "context_clip": "9508156eb34d.opus",
+  "target_clip": "0ab854a2362f.opus",
+  "target_text": "Yeah, there you go.",
+  "target_speaker": "A",
+  "options": [
+   "Sarcastic",
+   "Reluctantly giving in",
+   "Brushing it off, dismissive",
+   "Agreeing enthusiastically"
+  ]
+ },
+ {
+  "trial_id": "cv2_005",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Hello."
+   },
+   {
+    "speaker": "B",
+    "text": "Hi."
+   },
+   {
+    "speaker": "A",
+    "text": "Hey."
+   },
+   {
+    "speaker": "B",
+    "text": "Nice to meet you."
+   },
+   {
+    "speaker": "A",
+    "text": "You as well."
+   },
+   {
+    "speaker": "B",
+    "text": "Thank you."
+   },
+   {
+    "speaker": "A",
+    "text": "What are you up to?"
+   },
+   {
+    "speaker": "B",
+    "text": "Just sitting here and chilling. I got my cats with me."
+   },
+   {
+    "speaker": "B",
+    "text": "My dog."
+   }
+  ],
+  "context_clip": "8ce73d85c8ea.opus",
+  "target_clip": "fe61ac2ef514.opus",
+  "target_text": "Oh, I have my cat here too.",
+  "target_speaker": "A",
+  "options": [
+   "Announcing excitedly",
+   "Stating matter-of-factly",
+   "Complaining, exasperated",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_006",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "It's my friends going into that direction. So I was thinking about following him and doing online courses like college. And I was like, I think I should look into it because life is short."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, definitely."
+   },
+   {
+    "speaker": "A",
+    "text": "You should definitely look into it."
+   },
+   {
+    "speaker": "A",
+    "text": "And, of course, with, like, the whole therapy thing, I mean, there's a lot of volunteer positions."
+   },
+   {
+    "speaker": "A",
+    "text": "And not because people want to talk about how they feel. They want to... share, they want to vent about stuff that's going on in their life, you know, give them a voice."
+   },
+   {
+    "speaker": "B",
+    "text": "For sure."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "That's something I'd always be interested in."
+   },
+   {
+    "speaker": "B",
+    "text": "How about you? What are your passions?"
+   },
+   {
+    "speaker": "A",
+    "text": "Well, I mean, I'll be honest."
+   },
+   {
+    "speaker": "A",
+    "text": "I...."
+   }
+  ],
+  "context_clip": "d31f4926e046.opus",
+  "target_clip": "e1b8e9861526.opus",
+  "target_text": "I've really been into video games and stuff like that.",
+  "target_speaker": "A",
+  "options": [
+   "Sarcastic",
+   "Hesitant, unsure",
+   "Defensive, justifying oneself",
+   "Announcing excitedly"
+  ]
+ },
+ {
+  "trial_id": "cv2_007",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "When I had my oldest son, there was a snowstorm and the nurses, many of them ended up staying, having to stay at the hospital because they couldn't get home on the roads for like three, four days. I felt so bad for them."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "So that's really tough."
+   },
+   {
+    "speaker": "A",
+    "text": "I hope that they're again wrong about the amount of snow we're supposed to get."
+   },
+   {
+    "speaker": "B",
+    "text": "I hope so too."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "We're definitely not ready for 17 inches. That's a lot. I grew up in New England. That's a lot even for New England."
+   },
+   {
+    "speaker": "B",
+    "text": "But what was it like in New England?"
+   },
+   {
+    "speaker": "A",
+    "text": "Um."
+   },
+   {
+    "speaker": "A",
+    "text": "So it was like 30 years ago when I was a kid."
+   },
+   {
+    "speaker": "A",
+    "text": "So a lot, I'm assuming, has changed because I haven't been back in a while."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "4d8ee10c827e.opus",
+  "target_clip": "7af3565c8648.opus",
+  "target_text": "It was nice.",
+  "target_speaker": "A",
+  "options": [
+   "Sarcastic",
+   "Praising, admiring",
+   "Hesitant, unsure",
+   "Insisting emphatically"
+  ]
+ },
+ {
+  "trial_id": "cv2_008",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "That's good. Like Value Village,"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "unfortunately."
+   },
+   {
+    "speaker": "B",
+    "text": "There's There's no more value at Value Village."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, it's just like it's a bit cheaper."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "100%."
+   },
+   {
+    "speaker": "B",
+    "text": "Um,"
+   },
+   {
+    "speaker": "B",
+    "text": "yeah, and there's a cute little cute little grocery stores and stuff, like"
+   },
+   {
+    "speaker": "B",
+    "text": "I just loved going to town and shopping for dinner, whatever, and yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, they haven't really changed too much of it."
+   },
+   {
+    "speaker": "B",
+    "text": "No, I think that they sort of like,"
+   },
+   {
+    "speaker": "B",
+    "text": "well also because it's historic kind of fishing village, they sort of keep it, you know, the same because it's very touristic as well. They like to have"
+   },
+   {
+    "speaker": "A",
+    "text": "Mhm."
+   },
+   {
+    "speaker": "B",
+    "text": "their tourist season there and everything. So,"
+   },
+   {
+    "speaker": "B",
+    "text": "and it's always nice to walk down the the docks where all the boats are and stuff. Like"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, yes. Did you see that video of that girl getting pulled in by a seal? Yeah. That was crazy."
+   },
+   {
+    "speaker": "B",
+    "text": "yeah."
+   }
+  ],
+  "context_clip": "070fdad87201.opus",
+  "target_clip": "5e2fb172c780.opus",
+  "target_text": "Yeah. I didn't know that that could happen.",
+  "target_speaker": "A",
+  "options": [
+   "Stating matter-of-factly",
+   "Sarcastic",
+   "Defensive, justifying oneself",
+   "Surprised, astonished"
+  ]
+ },
+ {
+  "trial_id": "cv2_009",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Oh, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "And it was just like too hard to like find her, you know, because like she would jump out of the van every time I, you know, went to a gig or was trying to leave."
+   },
+   {
+    "speaker": "A",
+    "text": "And I had to find her, which is okay."
+   },
+   {
+    "speaker": "A",
+    "text": "You know, I know, you know, she's she was a kitten."
+   },
+   {
+    "speaker": "A",
+    "text": "She was just exploring the world."
+   },
+   {
+    "speaker": "B",
+    "text": "She looks small."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, she looks very small in that picture."
+   },
+   {
+    "speaker": "A",
+    "text": "What?"
+   },
+   {
+    "speaker": "B",
+    "text": "So, yeah, a kitten."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, she looks tiny."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, yeah, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Well, I guess we're supposed to talk about our online reviews, a good way to decide."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, it's just a picture."
+   },
+   {
+    "speaker": "A",
+    "text": "I think so."
+   },
+   {
+    "speaker": "B",
+    "text": "I tend to do a lot of online reviews of anything that I'm deciding to buy or anything like that."
+   }
+  ],
+  "context_clip": "7e2b37f8812a.opus",
+  "target_clip": "217604b60969.opus",
+  "target_text": "Oh, you actually like ad reviews or something?",
+  "target_speaker": "A",
+  "options": [
+   "Asking for confirmation",
+   "Asking in disbelief",
+   "Sarcastic",
+   "Teasing playfully"
+  ]
+ },
+ {
+  "trial_id": "cv2_010",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "So I think it's an Albuquerque."
+   },
+   {
+    "speaker": "B",
+    "text": "I'm going to put you out of here."
+   },
+   {
+    "speaker": "A",
+    "text": "Nice."
+   },
+   {
+    "speaker": "A",
+    "text": "I've never been out there."
+   },
+   {
+    "speaker": "A",
+    "text": "I used to live in Los Angeles, though, so, I mean, it's not too far."
+   },
+   {
+    "speaker": "B",
+    "text": "Where are you based in?"
+   },
+   {
+    "speaker": "A",
+    "text": "Now I live in Georgia."
+   },
+   {
+    "speaker": "B",
+    "text": "Georgia?"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "B",
+    "text": "What part of Georgia?"
+   },
+   {
+    "speaker": "A",
+    "text": "The other man I landed."
+   },
+   {
+    "speaker": "B",
+    "text": "Atlanta, okay."
+   },
+   {
+    "speaker": "B",
+    "text": "I used to live there, Atlanta and Savannah, in what's called St. Mary's, Georgia."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, nice."
+   },
+   {
+    "speaker": "B",
+    "text": "But I moved back to West Coast, New Mexico."
+   },
+   {
+    "speaker": "B",
+    "text": "And the weather out here is really nice. It don't hardly rain. It don't hardly snow."
+   },
+   {
+    "speaker": "B",
+    "text": "If it snows, it snows like this, and the mouse is up. That's it."
+   },
+   {
+    "speaker": "A",
+    "text": "Is it like hot all the time out there?"
+   },
+   {
+    "speaker": "B",
+    "text": "It's hot out time out here, yes."
+   },
+   {
+    "speaker": "B",
+    "text": "Usually."
+   },
+   {
+    "speaker": "A",
+    "text": "Wow."
+   },
+   {
+    "speaker": "B",
+    "text": "It's a human."
+   },
+   {
+    "speaker": "A",
+    "text": "What it look"
+   }
+  ],
+  "context_clip": "81d64b85f723.opus",
+  "target_clip": "2081bd12a516.opus",
+  "target_text": "What does it look like on the border of Mexico and Mexico?",
+  "target_speaker": "A",
+  "options": [
+   "Joking around",
+   "Asking a genuine question",
+   "Asking rhetorically",
+   "Asking in disbelief"
+  ]
+ },
+ {
+  "trial_id": "cv2_011",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "I think my girlfriend had that in mind, but she didn't tell me about that."
+   },
+   {
+    "speaker": "A",
+    "text": "That's insane."
+   },
+   {
+    "speaker": "B",
+    "text": "But because, you know, we wanted to go there and check out, you know, all the Shakespeare Museum stuff and everything like that."
+   },
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "B",
+    "text": "But we drove over there from Oxford and then she bought tickets and like..."
+   },
+   {
+    "speaker": "B",
+    "text": "And it ended up being a really special night."
+   },
+   {
+    "speaker": "B",
+    "text": "And the cool thing about that season at the Royal Shakespeare Theatre was that"
+   },
+   {
+    "speaker": "B",
+    "text": "that guy who was really controversial, the guy who was the director, I forgot what his name is, but he had long hair."
+   },
+   {
+    "speaker": "B",
+    "text": "And he hired an all-black cast for the season."
+   },
+   {
+    "speaker": "B",
+    "text": "So, like, all the actors playing Hamlet were all black."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh my gosh, please."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, yeah."
+   }
+  ],
+  "context_clip": "76cc3a4528ab.opus",
+  "target_clip": "2c71801f671b.opus",
+  "target_text": "No, that's insane.",
+  "target_speaker": "A",
+  "options": [
+   "Disagreeing firmly",
+   "Scared, alarmed",
+   "Surprised, astonished",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_012",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "I don't have a morning routine or a bed, you know, like people make videos about that."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, I don't have, like, I just do whatever fits my day or my mood."
+   },
+   {
+    "speaker": "B",
+    "text": "Like, these selections up here, do you unwind better with silence or calming sounds?"
+   },
+   {
+    "speaker": "A",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "mmm"
+   },
+   {
+    "speaker": "A",
+    "text": "You know, sometimes..."
+   },
+   {
+    "speaker": "B",
+    "text": "I have two dogs and a cat that likes to pick on the dog."
+   },
+   {
+    "speaker": "A",
+    "text": "Uhm"
+   },
+   {
+    "speaker": "B",
+    "text": "So yeah, no. Calming sounds and silence."
+   },
+   {
+    "speaker": "B",
+    "text": "I like have, it's like having toddlers running around."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, exactly. Which I have one running around right now."
+   },
+   {
+    "speaker": "A",
+    "text": "Uhm"
+   },
+   {
+    "speaker": "B",
+    "text": "It's."
+   },
+   {
+    "speaker": "A",
+    "text": "And we have three cats."
+   },
+   {
+    "speaker": "A",
+    "text": "So sometimes I'll hear the cat. Sometimes the cats will fight in the middle of the night and you'll just hear like."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, especially because two of them gang up on one of them."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, no."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, and he's kind of like the lowly one, like he's like the bullied one."
+   }
+  ],
+  "context_clip": "82edab74a421.opus",
+  "target_clip": "baf2a45083b4.opus",
+  "target_text": "So sometimes you'll hear him kind of like, you know, after that happens.",
+  "target_speaker": "A",
+  "options": [
+   "Scared, alarmed",
+   "Complaining, exasperated",
+   "Hesitant, unsure",
+   "Telling a story"
+  ]
+ },
+ {
+  "trial_id": "cv2_013",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Sure."
+   },
+   {
+    "speaker": "A",
+    "text": "And this is, I think,"
+   },
+   {
+    "speaker": "B",
+    "text": "Well, it's just western culture, but sure. Like there are subtle differences with us."
+   },
+   {
+    "speaker": "A",
+    "text": "part"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, but we're you're not We're not talking about European We're not talking about Eurovision, and we're not talking You can't You couldn't name a single"
+   },
+   {
+    "speaker": "B",
+    "text": "No, but"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, okay. Anyway, well, I don't know."
+   },
+   {
+    "speaker": "B",
+    "text": "What couldn't I name?"
+   },
+   {
+    "speaker": "A",
+    "text": "Like um like a European designer brand or or like a like a European designer. How about that? Like um"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, I could, Zara."
+   },
+   {
+    "speaker": "B",
+    "text": "Zara,"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay fine, that was a terrible example because obviously Europeans are You're You're a fashionable person, too, so that was Okay, bad choice. Anyway, the the point is"
+   },
+   {
+    "speaker": "B",
+    "text": "is European, Stradivarius, Bershka, Mango,"
+   },
+   {
+    "speaker": "B",
+    "text": "yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "T."
+   },
+   {
+    "speaker": "A",
+    "text": "The point is, I think that like"
+   },
+   {
+    "speaker": "A",
+    "text": "Canadian culture has become a culture of sort of negation, which I find sort of"
+   },
+   {
+    "speaker": "B",
+    "text": "really?"
+   },
+   {
+    "speaker": "A",
+    "text": "sort of uh Well, it's bad for everybody, right? So it's like if"
+   },
+   {
+    "speaker": "B",
+    "text": "But did you grow up in a religious household?"
+   },
+   {
+    "speaker": "A",
+    "text": "No."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "No."
+   }
+  ],
+  "context_clip": "96814e419707.opus",
+  "target_clip": "1f6992242077.opus",
+  "target_text": "Yes, and the US is a more religious place.",
+  "target_speaker": "A",
+  "options": [
+   "Agreeing enthusiastically",
+   "Agreeing reluctantly",
+   "Asking for confirmation",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_014",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "I think if we took vacation days, we could bust it out in a week."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "A week."
+   },
+   {
+    "speaker": "A",
+    "text": "All right."
+   },
+   {
+    "speaker": "A",
+    "text": "But then the week we had to have a day for moving. We need at least like with a room this size, if I have a friend to help me with the floors, that'll take me about three days max till I get it like perfect."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, we should stain all the wood and get it all cut and measured, at least stained and dried. So we probably do that like before, like on after work or on days off before we actually take the time off to get a, you know, a head start in the wood."
+   },
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "And that's"
+   },
+   {
+    "speaker": "A",
+    "text": "And that's got to dry, too."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "I like that."
+   },
+   {
+    "speaker": "A",
+    "text": "uh-mm"
+   }
+  ],
+  "context_clip": "d45741331947.opus",
+  "target_clip": "e73eae0ad59b.opus",
+  "target_text": "Multiple coats as well.",
+  "target_speaker": "A",
+  "options": [
+   "Asking for confirmation",
+   "Thinking aloud",
+   "Complaining, exasperated",
+   "Demanding, ordering"
+  ]
+ },
+ {
+  "trial_id": "cv2_015",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Yeah, I had a few questions about that because the ones from last night still say like in review and zero."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, sometimes they take a couple days."
+   },
+   {
+    "speaker": "B",
+    "text": "Mmm"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay, okay. I was checking like all day today, like updating it and stuff."
+   },
+   {
+    "speaker": "B",
+    "text": "But I was like, okay, I could do this like an hour a night."
+   },
+   {
+    "speaker": "B",
+    "text": "It's kind of easy for me. And I'm usually awake at this time. It's 1130 where I'm at."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, me too."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, okay, cool. Yeah, there was the person I had before you, I guess you couldn't really connect his microphone. He said good morning to me. I was like, good morning."
+   },
+   {
+    "speaker": "B",
+    "text": "No."
+   },
+   {
+    "speaker": "A",
+    "text": "And"
+   },
+   {
+    "speaker": "A",
+    "text": "That's crazy."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, because of the time differences, I guess."
+   },
+   {
+    "speaker": "A",
+    "text": "Good morning."
+   },
+   {
+    "speaker": "A",
+    "text": "I just say that to be funny."
+   }
+  ],
+  "context_clip": "088a0c27f014.opus",
+  "target_clip": "2dc357ccf93b.opus",
+  "target_text": "I'm like, good morning.",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Stating matter-of-factly",
+   "Joking around",
+   "Asking in disbelief"
+  ]
+ },
+ {
+  "trial_id": "cv2_016",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "So going back and forth from Tampa to Orlando."
+   },
+   {
+    "speaker": "A",
+    "text": "oohh"
+   },
+   {
+    "speaker": "A",
+    "text": "That's a lot."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, it was. But it was, yeah, it was a hustle for sure, Monday through Friday."
+   },
+   {
+    "speaker": "B",
+    "text": "Sometimes we would just stay down, you know, spend the night in Orlando for the weekend or that Saturday at least, you know, just to be out there. Yeah. So, but no, it was cool."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "It was fun."
+   },
+   {
+    "speaker": "B",
+    "text": "We definitely enjoyed it."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, I've been watching this British guy on YouTube."
+   },
+   {
+    "speaker": "A",
+    "text": "He just like goes through how different Britain and English people in the UK is from America."
+   },
+   {
+    "speaker": "A",
+    "text": "And you can tell he's like obsessed with America. He wants to move here so bad."
+   },
+   {
+    "speaker": "A",
+    "text": "But he loves Texas. He's always talking about Texas and how he wants to go there."
+   }
+  ],
+  "context_clip": "fc867f18cf40.opus",
+  "target_clip": "017d99dfbab8.opus",
+  "target_text": "And I really feel like I've heard a lot of people who really like Texas.",
+  "target_speaker": "A",
+  "options": [
+   "Asking in disbelief",
+   "Insisting emphatically",
+   "Sarcastic",
+   "Thinking aloud"
+  ]
+ },
+ {
+  "trial_id": "cv2_017",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "It was so bad."
+   },
+   {
+    "speaker": "B",
+    "text": "It was bad. It was, to me, it was bad. And, you know, I'm an African-American saying this, and I get so much backlash from it because it's just like,"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Now, I love, like, Lovecraft Country, but to me, I didn't like centers. I didn't like the way it was."
+   },
+   {
+    "speaker": "A",
+    "text": "It just kind of took a left turn for me."
+   },
+   {
+    "speaker": "A",
+    "text": "It was like one minute I was thinking it was going to be one kind of movie."
+   },
+   {
+    "speaker": "B",
+    "text": "It did."
+   },
+   {
+    "speaker": "A",
+    "text": "And the next minute they're like all vampires."
+   },
+   {
+    "speaker": "B",
+    "text": "Exactly."
+   },
+   {
+    "speaker": "B",
+    "text": "Singing a freaking lullaby. It was like this fairy tale. And I'm just like, well, I..."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "And when my friend was talking to me about it, he was like, well, there was a lot of symbolism. I'm like, well, you know, for someone who doesn't really understand the context, it was very confusing."
+   },
+   {
+    "speaker": "B",
+    "text": "It was there was."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, well, they made it like Rocky Horror Picture Show, kind of like with zombies and stuff like that. I was like, oh my god, this is too much for me."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "It was so cliche. It was just like, what is even the plot going? Like, what's going on?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "5c5a1fbb8b0f.opus",
+  "target_clip": "2ab38f541985.opus",
+  "target_text": "I don't know. I forgot. I forgot like midway through.",
+  "target_speaker": "A",
+  "options": [
+   "Joking around",
+   "Defensive, justifying oneself",
+   "Apologising",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_018",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "So I feel like if if I'm a vegetarian or a vegan like and I only [lip smack] got like western food, it would be like salad."
+   },
+   {
+    "speaker": "B",
+    "text": "Like cold food every day. Like how can you survive like that?"
+   },
+   {
+    "speaker": "A",
+    "text": "[tsk] Like uh, I come from Gujarat, right. I used to live there. There were some two hundred and fifty varieties of bread."
+   },
+   {
+    "speaker": "B",
+    "text": "Right. Right, uh-huh."
+   },
+   {
+    "speaker": "B",
+    "text": "Mmm."
+   },
+   {
+    "speaker": "A",
+    "text": "And the grain used were millet. Bajra, which is uh, [tsk] they call am-amaranth these days, yeah, here in the west where are these, these are staple food in India"
+   },
+   {
+    "speaker": "B",
+    "text": "[clicks tongue] Oh yeah. Oh yeah. I'm around. Yeah, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "If you go to a villager, they will be like so strong, you know."
+   },
+   {
+    "speaker": "A",
+    "text": "It's only the city people who are weak sitting behind the bloody PCs and computers with a, like a question mark neck they have, sitting in the chair and then they want to invent a chair for a straight spine."
+   },
+   {
+    "speaker": "B",
+    "text": "[chuckles] Yeah."
+   }
+  ],
+  "context_clip": "4533cc536a12.opus",
+  "target_clip": "4b20cb352362.opus",
+  "target_text": "Whereas go and see the villagers, they are have simple food.",
+  "target_speaker": "A",
+  "options": [
+   "Pleading, begging",
+   "Insisting emphatically",
+   "Sarcastic",
+   "Hesitant, unsure"
+  ]
+ },
+ {
+  "trial_id": "cv2_019",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yeah, I mean, it's so complex, our families, you know."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "It's so, yeah, they are."
+   },
+   {
+    "speaker": "B",
+    "text": "It's like you love everybody to death. And if one person outside the family were to attack another person inside the family, then we'd all be united."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes."
+   },
+   {
+    "speaker": "B",
+    "text": "You know, I get that against that person. But then, like, we might nitpick at each other."
+   },
+   {
+    "speaker": "B",
+    "text": "uhmm"
+   },
+   {
+    "speaker": "B",
+    "text": "We might get offended over little things."
+   },
+   {
+    "speaker": "B",
+    "text": "uhmm"
+   },
+   {
+    "speaker": "B",
+    "text": "But it's small things. And, yeah, no, especially between the siblings, there's really no, like, love lost or anything."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Like well"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "we're all good friends to more or less degree. Like, life moves you on."
+   },
+   {
+    "speaker": "B",
+    "text": "Like"
+   },
+   {
+    "speaker": "B",
+    "text": "A different seasons you're closer different siblings,or"
+   },
+   {
+    "speaker": "B",
+    "text": "you know"
+   },
+   {
+    "speaker": "B",
+    "text": "A different seasons you're closer different siblings or you know different things like that but yeah"
+   },
+   {
+    "speaker": "A",
+    "text": "I love how that works."
+   },
+   {
+    "speaker": "A",
+    "text": "uh,,"
+   },
+   {
+    "speaker": "A",
+    "text": "Through the years, I would be very close with my sister. She and I would almost be like thieves, you know, just, you know, hanging out."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh,"
+   },
+   {
+    "speaker": "A",
+    "text": "yeah"
+   }
+  ],
+  "context_clip": "3af719e8f9b3.opus",
+  "target_clip": "79257a39149b.opus",
+  "target_text": "What do you call that?",
+  "target_speaker": "A",
+  "options": [
+   "Grossed out, protesting",
+   "Asking in disbelief",
+   "Thinking aloud",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_020",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "in the text."
+   },
+   {
+    "speaker": "B",
+    "text": "But yeah, I f- I feel like"
+   },
+   {
+    "speaker": "B",
+    "text": "yeah, I feel like"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "That's interesting. What do you what do you think that draw is? Can you explain that?"
+   },
+   {
+    "speaker": "B",
+    "text": "the draw of trying to see those places in real life,"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "uh I don't know. It just feels like"
+   },
+   {
+    "speaker": "B",
+    "text": "I don't know if I have like a intrinsic drive of"
+   },
+   {
+    "speaker": "B",
+    "text": "you know,"
+   },
+   {
+    "speaker": "B",
+    "text": "like just wanted to go there, but it's just feels like if I go there, it'll just be very interesting and just kind of"
+   },
+   {
+    "speaker": "A",
+    "text": "Describe interesting."
+   },
+   {
+    "speaker": "B",
+    "text": "'cause, um,"
+   },
+   {
+    "speaker": "B",
+    "text": "I, well, at like, my whole family is Christian and I guess I was born into a Christian family. I had like a little rebellious phase when I was in high school. I actually got slapped by my mom 'cause I said to her like, \"I don't believe in God.\""
+   },
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "Right, right."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, yeah."
+   }
+  ],
+  "context_clip": "586035be51d8.opus",
+  "target_clip": "c02099c84b28.opus",
+  "target_text": "Get some sense into you, young man.",
+  "target_speaker": "A",
+  "options": [
+   "Venting angrily",
+   "Demanding, ordering",
+   "Pleading, begging",
+   "Joking around"
+  ]
+ },
+ {
+  "trial_id": "cv2_021",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Nice."
+   },
+   {
+    "speaker": "B",
+    "text": "I definitely want to do maybe something if Lafarge opens up again, you know?"
+   },
+   {
+    "speaker": "B",
+    "text": "Would be nice to do like a little barbecue outside, cuz we can cook out there."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, wait, uh, where?"
+   },
+   {
+    "speaker": "B",
+    "text": "And it's like a beach day. Lafarge, oh not Lafarge, uh White Pine Beach."
+   },
+   {
+    "speaker": "A",
+    "text": "White Pine Beach? Where's that again?"
+   },
+   {
+    "speaker": "B",
+    "text": "Sasamat Lake."
+   },
+   {
+    "speaker": "B",
+    "text": "You know where it is?"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, is it Belcarra? Yeah, yeah, yeah, yeah, yeah, or"
+   },
+   {
+    "speaker": "B",
+    "text": "Belcarra."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Mhm."
+   },
+   {
+    "speaker": "A",
+    "text": "Rocky Point."
+   },
+   {
+    "speaker": "B",
+    "text": "Rocky Point is nice, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I I see so many people doing Korean barbecue there."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, we could take one of those benches, right, like those tables over there? Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, yeah, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "And then do you have like portable like gas stoves?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, I do."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, so we could do that."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, I have like a whole like like actual stovetop to cook, cook, uh, to cook on, so"
+   },
+   {
+    "speaker": "A",
+    "text": "Mm."
+   },
+   {
+    "speaker": "B",
+    "text": "I think it'd be really good, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "I can show my I can bring out like, I'll be shirtless and have my Kiss the Chef apron outside. Yes!"
+   }
+  ],
+  "context_clip": "ca413eda7ae6.opus",
+  "target_clip": "d63980fc1c95.opus",
+  "target_text": "You just have to be shirtless.",
+  "target_speaker": "A",
+  "options": [
+   "Teasing playfully",
+   "Demanding, ordering",
+   "Stating matter-of-factly",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_022",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Yeah. Or, you mean a rice bag?"
+   },
+   {
+    "speaker": "A",
+    "text": "sorry? No. For For For star trails this one's enough."
+   },
+   {
+    "speaker": "B",
+    "text": "You mean a rice bag? You put an ear in the rice bag."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. Okay. Fair enough."
+   },
+   {
+    "speaker": "A",
+    "text": "cuz uh, the, the the moon it it gets shaky. Anyway, that's a secondary not important. Uh, yeah, so star trails is another, uh, super interesting thing that I like to do, but uh you need to get out. You can't really do it in the city, honestly."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh."
+   },
+   {
+    "speaker": "B",
+    "text": "That's cool."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, for sure. Um,"
+   },
+   {
+    "speaker": "B",
+    "text": "so yeah, like my camera roll mostly consists of like night skies, a little blobs here and there. Um I definitely need to learn how to do it properly. Um but someone who has a crazy zoom lens is my boyfriend. He's actually a photographer"
+   },
+   {
+    "speaker": "A",
+    "text": "Mhm."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, well, that's nice."
+   },
+   {
+    "speaker": "B",
+    "text": "professionally. Um he's a commercial photographer, so he shoots like real estates and"
+   },
+   {
+    "speaker": "A",
+    "text": "Uh-huh."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, no way. That's nice."
+   },
+   {
+    "speaker": "A",
+    "text": "Ah, okay. Interesting."
+   }
+  ],
+  "context_clip": "8904aae9f360.opus",
+  "target_clip": "96bb4815c207.opus",
+  "target_text": "Might as well.",
+  "target_speaker": "A",
+  "options": [
+   "Reluctantly giving in",
+   "Acknowledging, just following along",
+   "Sarcastic",
+   "Proposing enthusiastically"
+  ]
+ },
+ {
+  "trial_id": "cv2_023",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Huh."
+   },
+   {
+    "speaker": "A",
+    "text": "I don't know. I haven't really thought about tuna as being uncooked. That's interesting."
+   },
+   {
+    "speaker": "B",
+    "text": "I was going to say, what's your least favorite now that you know mine?"
+   },
+   {
+    "speaker": "A",
+    "text": "Um..."
+   },
+   {
+    "speaker": "A",
+    "text": "Just badly cooked food."
+   },
+   {
+    "speaker": "A",
+    "text": "I don't think I've ever really come across food that I dislike. I'm not too big on food that, it's not about taste, it's about texture. I don't like food that's gonna get stuck like in between my teeth when it's really stringy or when there's just like all, like again, I grew up with white parents. Sometimes the boiled vegetables just lost all flavor and you're sitting there like, what am I even eating? What is this?"
+   },
+   {
+    "speaker": "A",
+    "text": "And so it's not really anything about"
+   },
+   {
+    "speaker": "A",
+    "text": "There we go. It's not really anything about,"
+   },
+   {
+    "speaker": "A",
+    "text": "In, I"
+   }
+  ],
+  "context_clip": "ad743fd98f79.opus",
+  "target_clip": "0c3871aa77d8.opus",
+  "target_text": "As far as I think, it's not really anything about a food dish.",
+  "target_speaker": "A",
+  "options": [
+   "Disagreeing firmly",
+   "Defensive, justifying oneself",
+   "Thinking aloud",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_024",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "You know, sometimes people say I look like a pirate or something."
+   },
+   {
+    "speaker": "A",
+    "text": "But, yeah, can't help it."
+   },
+   {
+    "speaker": "B",
+    "text": "Can't help it. It's that, you know, it's that Mongolian heritage."
+   },
+   {
+    "speaker": "A",
+    "text": "It's my style."
+   },
+   {
+    "speaker": "A",
+    "text": "That Mongolian Viking heritage."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, pillaging, you know, it's in our blood. What can we do?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Pirates."
+   },
+   {
+    "speaker": "A",
+    "text": "Pirates of"
+   },
+   {
+    "speaker": "A",
+    "text": "Pirates of the Gobi Desert."
+   },
+   {
+    "speaker": "A",
+    "text": "You know."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "No Caribbean."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, my people didn't make it to the Caribbean either."
+   },
+   {
+    "speaker": "A",
+    "text": "No."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "No, we said, yeah, we like those northern cold waters."
+   },
+   {
+    "speaker": "B",
+    "text": "We liked Iceland and Greenland and Canada."
+   },
+   {
+    "speaker": "A",
+    "text": "It's definitely not your..."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "But yeah, no, life skills."
+   },
+   {
+    "speaker": "A",
+    "text": "And then here you are."
+   },
+   {
+    "speaker": "A",
+    "text": "And then there you are in Stewart, you know."
+   }
+  ],
+  "context_clip": "100bde4825a6.opus",
+  "target_clip": "9fcc5531e4bc.opus",
+  "target_text": "Do you really get baked?",
+  "target_speaker": "A",
+  "options": [
+   "Grossed out, protesting",
+   "Teasing playfully",
+   "Asking in disbelief",
+   "Asking a genuine question"
+  ]
+ },
+ {
+  "trial_id": "cv2_025",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Okay, here we go."
+   },
+   {
+    "speaker": "B",
+    "text": "You ready?"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, I'm ready."
+   },
+   {
+    "speaker": "A",
+    "text": "So I actually was having this conversation as well, and I was trying to get my– yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, really?"
+   },
+   {
+    "speaker": "A",
+    "text": "So, I mean, I don't know if this is considered simple, okay?"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   }
+  ],
+  "context_clip": "50447a72f605.opus",
+  "target_clip": "53461bef6ae7.opus",
+  "target_text": "But I think it's more like meticulous.",
+  "target_speaker": "A",
+  "options": [
+   "Hesitant, unsure",
+   "Praising, admiring",
+   "Complaining, exasperated",
+   "Correcting someone"
+  ]
+ },
+ {
+  "trial_id": "cv2_026",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "you know."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "If we ended up in the bush somewhere stuck for a few days, I wouldn't starve."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah. My mum wouldn't let me cook, but I would watch her intensively"
+   },
+   {
+    "speaker": "A",
+    "text": "because she would make these West Indian dishes"
+   },
+   {
+    "speaker": "A",
+    "text": "that I love and then on the weekend it was a traditional meal. It would be rice and peas, me going to chat a little patois now, it would be rice and peas and some jerk chicken with some beautiful salad on the side and a sorrel drink or Champagne Kola was my favorite. And,"
+   },
+   {
+    "speaker": "B",
+    "text": "Nice."
+   },
+   {
+    "speaker": "A",
+    "text": "yeah, just loved it. So, I'd watch my mum intensely, and I learned a lot from her just by watching."
+   },
+   {
+    "speaker": "A",
+    "text": "You know the greatest thing is, um,"
+   },
+   {
+    "speaker": "A",
+    "text": "now I can cook for her and she goes, \"What? You cook so good?"
+   }
+  ],
+  "context_clip": "f473a0027de1.opus",
+  "target_clip": "5015162961ac.opus",
+  "target_text": "I'm impressed. Good for you.\" Well, I'm not going to starve either.",
+  "target_speaker": "A",
+  "options": [
+   "Defensive, justifying oneself",
+   "Mocking, imitating someone",
+   "Sarcastic",
+   "Praising, admiring"
+  ]
+ },
+ {
+  "trial_id": "cv2_027",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "It's like, you're not using Chad GPT with like typing, you're just, you're constantly using your voice and it's constantly giving you feedback on your,"
+   },
+   {
+    "speaker": "A",
+    "text": "on that new input."
+   },
+   {
+    "speaker": "A",
+    "text": "I just, I think like consumers are just not used to it enough yet."
+   },
+   {
+    "speaker": "B",
+    "text": "ohh"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "This is catching on in other generations because a lot of them grew up with it."
+   },
+   {
+    "speaker": "B",
+    "text": "You know, so."
+   },
+   {
+    "speaker": "B",
+    "text": "It'll probably be the way to go here shortly."
+   },
+   {
+    "speaker": "B",
+    "text": "Might be the necklaces. Everyone to stop using phones, you know, and be able to speak into their necklace, talk about call sets and such and stuff like that."
+   }
+  ],
+  "context_clip": "d6aaa9ba4be2.opus",
+  "target_clip": "1a222dced137.opus",
+  "target_text": "Yeah, that's why it's like an assistant, but it's like a life assistant.",
+  "target_speaker": "A",
+  "options": [
+   "Sarcastic",
+   "Hesitant, unsure",
+   "Agreeing enthusiastically",
+   "Agreeing reluctantly"
+  ]
+ },
+ {
+  "trial_id": "cv2_028",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Okay, so, I don't bake cake often, but when I do"
+   },
+   {
+    "speaker": "A",
+    "text": "Wait, d- walk me through that that matcha e- mochi cake that you made. Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Mochi. Yes, yes, yes, yes. Okay, so, that's the only cake I've ever baked in my life."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, you [chuckles] don't say."
+   },
+   {
+    "speaker": "B",
+    "text": "[unintelligible noise] Cause I really wanted this matcha mochi dark chocolate."
+   },
+   {
+    "speaker": "A",
+    "text": "Where did you find the recipe for it?"
+   },
+   {
+    "speaker": "B",
+    "text": "Um, [tongue clicks] from uh Bon Appetit."
+   },
+   {
+    "speaker": "A",
+    "text": "Got it. Okay, 'kay, walk me through it."
+   },
+   {
+    "speaker": "B",
+    "text": "M-kay, okay, okay. -Kay, I find that their, the Bon Appetit recipe is not"
+   }
+  ],
+  "context_clip": "49338f3c3061.opus",
+  "target_clip": "5344e29b1960.opus",
+  "target_text": "The matcha flavor.",
+  "target_speaker": "A",
+  "options": [
+   "Grossed out, protesting",
+   "Stating matter-of-factly",
+   "Insisting emphatically",
+   "Asking for confirmation"
+  ]
+ },
+ {
+  "trial_id": "cv2_029",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "A lot of basketball players that like didn't get, you know, they never won anything."
+   },
+   {
+    "speaker": "B",
+    "text": "There's less people on the basketball team than on the football team."
+   },
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "That's true."
+   },
+   {
+    "speaker": "A",
+    "text": "Right, right."
+   },
+   {
+    "speaker": "B",
+    "text": "So it's easy to get out."
+   },
+   {
+    "speaker": "A",
+    "text": "No, no, that's true. A lot of really good players that never won that chip, you know."
+   },
+   {
+    "speaker": "A",
+    "text": "So, but it's also, it's the same thing with football. You know, you got players like Barry Sanders, you know what I'm saying? And other guys that, you know, out there playing for a lot of years and just, I'm sure they were really frustrated because it's like,"
+   },
+   {
+    "speaker": "A",
+    "text": "You know, every game, it's like they were carrying the whole team, it seemed like, because if it wasn't for Barry Sanders, you know, I don't think Detroit would have probably won as many games as they did."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, I agree."
+   },
+   {
+    "speaker": "A",
+    "text": "You know, they just weren't."
+   },
+   {
+    "speaker": "B",
+    "text": "I always wanted to see him in Golden Tate."
+   },
+   {
+    "speaker": "B",
+    "text": "All that. That was a good era. They had a really good team."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, exactly."
+   }
+  ],
+  "context_clip": "cde74fc4b026.opus",
+  "target_clip": "f49d5d3661e0.opus",
+  "target_text": "I agree with that.",
+  "target_speaker": "A",
+  "options": [
+   "Acknowledging, just following along",
+   "Agreeing reluctantly",
+   "Agreeing enthusiastically",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_030",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Oh, no, that's so bad."
+   },
+   {
+    "speaker": "A",
+    "text": "I know."
+   },
+   {
+    "speaker": "A",
+    "text": "I was so excited because I really love horses."
+   },
+   {
+    "speaker": "A",
+    "text": "I was so excited to"
+   },
+   {
+    "speaker": "A",
+    "text": "uhmm"
+   },
+   {
+    "speaker": "A",
+    "text": "to be with him."
+   },
+   {
+    "speaker": "A",
+    "text": "So, so sad."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, just the story that I have."
+   },
+   {
+    "speaker": "B",
+    "text": "That is."
+   },
+   {
+    "speaker": "A",
+    "text": "So I have this"
+   },
+   {
+    "speaker": "A",
+    "text": "you know the"
+   },
+   {
+    "speaker": "A",
+    "text": "the floating thing that's like a, it's like all the thing that you use in the pool, but it's like a long thing. I don't know what the name is. It's like a floaty."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "You can call that right?"
+   },
+   {
+    "speaker": "B",
+    "text": "It's like the one that you can lounge on."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, the long ones that people used to play around in the pool too."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, so I have This one from"
+   },
+   {
+    "speaker": "A",
+    "text": "well I just, I was just looking at it."
+   },
+   {
+    "speaker": "A",
+    "text": "I have this since I was 12 years old from a birthday. My mom did for me like a pool party."
+   },
+   {
+    "speaker": "A",
+    "text": "uhmm"
+   },
+   {
+    "speaker": "A",
+    "text": "She had surprised me"
+   },
+   {
+    "speaker": "A",
+    "text": "uhmm with all my family and my cousins and everything."
+   },
+   {
+    "speaker": "A",
+    "text": "So when my family gets together, it's like everyone. It's literally the whole family."
+   }
+  ],
+  "context_clip": "c9f7f5cef9d3.opus",
+  "target_clip": "7bd024aa270c.opus",
+  "target_text": "And it's rare when that happens.",
+  "target_speaker": "A",
+  "options": [
+   "Sarcastic",
+   "Telling a story",
+   "Complaining, exasperated",
+   "Asking for confirmation"
+  ]
+ },
+ {
+  "trial_id": "cv2_031",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Um he will need to go like potty, like poop."
+   },
+   {
+    "speaker": "A",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "B",
+    "text": "Um, maybe around 10 I try to take him out again. But there are some days, especially if it's raining, where he will refuse to poop and you're just gonna have to be out there walking him around until he gives in."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Very good. [chuckles]"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay, okay, okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Um, cause he hates going out in the rain. So just take him um, at around maybe like 10.30, 11 and then he should be good until um, until like 4 again, whenever you're leaving work."
+   },
+   {
+    "speaker": "A",
+    "text": "[clears throat] Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. So then usually around 4, okay. Goes"
+   },
+   {
+    "speaker": "B",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "Poo poo."
+   }
+  ],
+  "context_clip": "f49ac483455c.opus",
+  "target_clip": "0fe776355f36.opus",
+  "target_text": "Okay. But before you go to bed.",
+  "target_speaker": "A",
+  "options": [
+   "Demanding, ordering",
+   "Asking in disbelief",
+   "Asking for confirmation",
+   "Pleading, begging"
+  ]
+ },
+ {
+  "trial_id": "cv2_032",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yeah, my sister showed me that. It was like 1% or less of like Moroccan. And I'm like, yeah, I didn't get that. But it's weird because I asked her, I was like, hold on. Of all of this, there's no Caucasian? And she said apparently through all of it, there was no, you know, Caucasian in–"
+   },
+   {
+    "speaker": "B",
+    "text": "Because they break it down. Because they break it down through everything. Because basically, let's be real."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Our entire culture as a human species is to conquer, and grow, conquer and grow, conquer and grow."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, we don't need to conquer. Just grow."
+   },
+   {
+    "speaker": "A",
+    "text": "Hmm..."
+   }
+  ],
+  "context_clip": "d5d862ef54cb.opus",
+  "target_clip": "6308abb11858.opus",
+  "target_text": "Yeah, that's true.",
+  "target_speaker": "A",
+  "options": [
+   "Agreeing enthusiastically",
+   "Suddenly realising",
+   "Sarcastic",
+   "Agreeing reluctantly"
+  ]
+ },
+ {
+  "trial_id": "cv2_033",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Alrighty, so let's see."
+   },
+   {
+    "speaker": "A",
+    "text": "Tonight's topic is if you could bring only one item to a deserted island, what would it be?"
+   },
+   {
+    "speaker": "A",
+    "text": "And bullet points would consist of first imagine being stranded alone on an island."
+   },
+   {
+    "speaker": "B",
+    "text": "And imagine the two of us being stranded together."
+   },
+   {
+    "speaker": "B",
+    "text": "What strengths could the two of us use to survive? This is actually a fun question."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, do you watch Survivor?"
+   },
+   {
+    "speaker": "B",
+    "text": "No, I don't watch TV at all."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, i know"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm weird."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Um"
+   }
+  ],
+  "context_clip": "e1410c8b48d4.opus",
+  "target_clip": "f2374b66e9e9.opus",
+  "target_text": "What strengths could two of us use for survival?",
+  "target_speaker": "A",
+  "options": [
+   "Thinking aloud",
+   "Asking a genuine question",
+   "Mocking, imitating someone",
+   "Asking in disbelief"
+  ]
+ },
+ {
+  "trial_id": "cv2_034",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Sure."
+   },
+   {
+    "speaker": "B",
+    "text": "Sure."
+   },
+   {
+    "speaker": "A",
+    "text": "So I think it's that sense of being careful."
+   },
+   {
+    "speaker": "A",
+    "text": "Ahm.."
+   },
+   {
+    "speaker": "A",
+    "text": "And there are times, you know, for myself where"
+   },
+   {
+    "speaker": "A",
+    "text": "I witness moments, you know, kind of like what you just described, and also how they have helped me when I do remember them."
+   },
+   {
+    "speaker": "A",
+    "text": "Ahhh..."
+   },
+   {
+    "speaker": "B",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "You know, it's words that are said to me."
+   },
+   {
+    "speaker": "A",
+    "text": "Ahm..."
+   },
+   {
+    "speaker": "A",
+    "text": "That, you know, because if you factor in ego, a lot of people already think they already know everything. It's like where it comes from, the source, and yes, the moment."
+   },
+   {
+    "speaker": "A",
+    "text": "Because, you know, the story that you mentioned about the bride-to-be, you know, being in a panicky or anxious position."
+   },
+   {
+    "speaker": "A",
+    "text": "I've been there too myself, you know, and it takes me back to..."
+   }
+  ],
+  "context_clip": "a47e0c23d573.opus",
+  "target_clip": "541741abf37a.opus",
+  "target_text": "How I was helped by different people.",
+  "target_speaker": "A",
+  "options": [
+   "Announcing excitedly",
+   "Thinking aloud",
+   "Asking for confirmation",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_035",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "They had some..."
+   },
+   {
+    "speaker": "B",
+    "text": "I thought it was fake, but it's not."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, yes. No, they had some postings on Indeed about this."
+   },
+   {
+    "speaker": "B",
+    "text": "Are you serious? I'm an auto?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes."
+   },
+   {
+    "speaker": "B",
+    "text": "That's weird."
+   },
+   {
+    "speaker": "B",
+    "text": "I would never think this would be on Indeed."
+   },
+   {
+    "speaker": "A",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "B",
+    "text": "Wow."
+   },
+   {
+    "speaker": "A",
+    "text": "But some other things that I have, like, from my childhood, because, like, a few years ago, my mom passed away."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, I'm sorry."
+   },
+   {
+    "speaker": "A",
+    "text": "So, yes, she was sick."
+   },
+   {
+    "speaker": "A",
+    "text": "Thank you."
+   },
+   {
+    "speaker": "A",
+    "text": "But when she passed away, there was, like, a lot of, like, photos that she had, like, from when she was a kid."
+   },
+   {
+    "speaker": "A",
+    "text": "Like my grandma and my grandpa and even like on my dad's side of the family too."
+   },
+   {
+    "speaker": "A",
+    "text": "Like my grandma and my grandpa and even like on my dad's side of the family too."
+   },
+   {
+    "speaker": "A",
+    "text": "Like my grandma and my grandpa and even like on my dad's side of the family too."
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "And like, and like, I have a photo of my dad's mom from the 1940s."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, wow."
+   },
+   {
+    "speaker": "A",
+    "text": "I have a photo of my great grandparents from like the 1920s."
+   },
+   {
+    "speaker": "B",
+    "text": "Wow."
+   }
+  ],
+  "context_clip": "2213337eb81e.opus",
+  "target_clip": "ae93c5c31ac5.opus",
+  "target_text": "And then I have a photo of my great-great-grandma.",
+  "target_speaker": "A",
+  "options": [
+   "Suddenly realising",
+   "Hesitant, unsure",
+   "Announcing excitedly",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_036",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yeah, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "right"
+   },
+   {
+    "speaker": "A",
+    "text": "They're just fast and they got teeth."
+   },
+   {
+    "speaker": "A",
+    "text": "Like, he could have ripped my arm off if he wanted to."
+   },
+   {
+    "speaker": "B",
+    "text": "Now, okay, back to this alligator."
+   },
+   {
+    "speaker": "B",
+    "text": "What was his name? Fluffy?"
+   },
+   {
+    "speaker": "A",
+    "text": "No, his name was Betsy."
+   },
+   {
+    "speaker": "B",
+    "text": "No, it wasn't."
+   },
+   {
+    "speaker": "B",
+    "text": "That's great."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "That's awesome."
+   },
+   {
+    "speaker": "A",
+    "text": "We call him Betsy."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay, so how long did you have him?"
+   },
+   {
+    "speaker": "A",
+    "text": "Seven years."
+   },
+   {
+    "speaker": "B",
+    "text": "Was he fully grown? Like alligator grown?"
+   },
+   {
+    "speaker": "A",
+    "text": "No, he wasn't fully grown."
+   },
+   {
+    "speaker": "A",
+    "text": "He was only four and a half feet."
+   },
+   {
+    "speaker": "A",
+    "text": "Like, after I sold him to the zoo, I went to go check on him, like, four years after I sold him to the zoo, and he was up to eight feet."
+   },
+   {
+    "speaker": "B",
+    "text": "You are kidding."
+   },
+   {
+    "speaker": "A",
+    "text": "No."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean, my daughter's four and a half feet tall. She's pretty tiny."
+   },
+   {
+    "speaker": "B",
+    "text": "Her dad wasn't a big fella."
+   },
+   {
+    "speaker": "B",
+    "text": "uhm"
+   },
+   {
+    "speaker": "B",
+    "text": "So, I mean, I know how that's not that's not big for a human, but that's huge for alligator."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "864081ed6a46.opus",
+  "target_clip": "de513882ca19.opus",
+  "target_text": "And I used to put a muzzle on him and walk him like a dog.",
+  "target_speaker": "A",
+  "options": [
+   "Defensive, justifying oneself",
+   "Sarcastic",
+   "Joking around",
+   "Telling a story"
+  ]
+ },
+ {
+  "trial_id": "cv2_037",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Oh, that's awesome."
+   },
+   {
+    "speaker": "A",
+    "text": "So it actually became so popular, my kids all asked for a copy."
+   },
+   {
+    "speaker": "A",
+    "text": "And when I first made the list, I just imagined myself from morning until night what I needed."
+   },
+   {
+    "speaker": "A",
+    "text": "So when you start off in the morning, you know, you get up, you need whatever toiletries, you know, brushing your teeth and whatever, hairbrush, stuff like that. And then you need your layers of clothing."
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "So, you know, all your undergarments, your tops, your bottoms, and then your shoes, some sort of slipper."
+   },
+   {
+    "speaker": "A",
+    "text": "And then you need your outerwear. So, you know, and then the evening you need some sort of pajamas. And whatever you need to, your nighttime routine, the soaps, you know, lotions, shampoos, cream, you know, whatever that. So I started that."
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "And then I started building upon that because nowadays when you travel, so in the old days, my list had camera."
+   }
+  ],
+  "context_clip": "4838c1177c45.opus",
+  "target_clip": "37a7a15245d6.opus",
+  "target_text": "But now my list has evolved into phone and recharger, you know.",
+  "target_speaker": "A",
+  "options": [
+   "Telling a story",
+   "Defensive, justifying oneself",
+   "Correcting someone",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_038",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Oh, absolutely. Do you know, I'm with you there. I made the the same error of judgment when I decided to"
+   },
+   {
+    "speaker": "B",
+    "text": "learn myself, and like you say, through YouTube. Um,"
+   },
+   {
+    "speaker": "B",
+    "text": "I've got to a point now where I can kind of learn by ear a lot easier. So, there have been some advantages to that"
+   },
+   {
+    "speaker": "A",
+    "text": "Mhm."
+   },
+   {
+    "speaker": "A",
+    "text": "Mhm."
+   },
+   {
+    "speaker": "B",
+    "text": "decision, but"
+   },
+   {
+    "speaker": "B",
+    "text": "you know, I'm 22 years old, I've been a musician for 11 years, and now I'm at that stage, as well, where I'm trying to learn sheet music and feels like something I should have learned years and years ago."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Did you"
+   },
+   {
+    "speaker": "A",
+    "text": "take band or anything in high school?"
+   },
+   {
+    "speaker": "B",
+    "text": "No, the closest I got to that was being in the high school choir. Um I was in the high school rock band, of course, but"
+   },
+   {
+    "speaker": "A",
+    "text": "Mm."
+   },
+   {
+    "speaker": "A",
+    "text": "Mm."
+   },
+   {
+    "speaker": "B",
+    "text": "in rock 'n' roll, sheet music is not really necessary,"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "to be honest with you."
+   },
+   {
+    "speaker": "A",
+    "text": "Huh."
+   },
+   {
+    "speaker": "B",
+    "text": "Um,"
+   },
+   {
+    "speaker": "B",
+    "text": "in your opinion then, do you think not knowing how to read music makes someone less of a musician?"
+   }
+  ],
+  "context_clip": "2c700f3b3ea8.opus",
+  "target_clip": "1bdd1bdfb31c.opus",
+  "target_text": "No, not necessarily.",
+  "target_speaker": "A",
+  "options": [
+   "Disagreeing firmly",
+   "Hesitant, unsure",
+   "Sarcastic",
+   "Brushing it off, dismissive"
+  ]
+ },
+ {
+  "trial_id": "cv2_039",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "hats?"
+   },
+   {
+    "speaker": "B",
+    "text": "How did that happen?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, somehow because I don't know."
+   },
+   {
+    "speaker": "A",
+    "text": "I think I must have messed up on a stitch and it started coming out to be like a hat."
+   },
+   {
+    "speaker": "A",
+    "text": "And then when I did try to make a hat, it will come out into a blanket. So those are the problems that I was having when I first started."
+   },
+   {
+    "speaker": "B",
+    "text": "What?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "And now it's like I got it packed down. So I'm like, good. It's because if you don't do the, if you, if you mess up on a stitch, let's say you go to like, um, you got to."
+   },
+   {
+    "speaker": "A",
+    "text": "uhm"
+   },
+   {
+    "speaker": "A",
+    "text": "you got to."
+   },
+   {
+    "speaker": "A",
+    "text": "Because you got to, you got to turn it around, right?"
+   },
+   {
+    "speaker": "A",
+    "text": "Once you turn it around, you'll go into, because you got to flip it over. So once you flip it over and you start on the same, you know, you're going by row. So you start from the right and you go to the left. If you're doing it the other way, it will be left to right."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "but"
+   }
+  ],
+  "context_clip": "d0063fdfcc56.opus",
+  "target_clip": "c8dcbab69aec.opus",
+  "target_text": "And then you're supposed to like chain one and then turn it.",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Mocking, imitating someone",
+   "Explaining patiently",
+   "Asking for confirmation"
+  ]
+ },
+ {
+  "trial_id": "cv2_040",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Like, I know Sabrina Carpenter, she made her debut in, like, Disney."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, she wasn't making that much money."
+   },
+   {
+    "speaker": "B",
+    "text": "She made no money."
+   },
+   {
+    "speaker": "A",
+    "text": "I mean, she's rich now."
+   },
+   {
+    "speaker": "B",
+    "text": "Ah, yes, yes."
+   },
+   {
+    "speaker": "A",
+    "text": "I know."
+   },
+   {
+    "speaker": "B",
+    "text": "I don't really like her music anymore. You definitely seem like a Sabrina Carpenter fan."
+   },
+   {
+    "speaker": "A",
+    "text": "I know that."
+   },
+   {
+    "speaker": "A",
+    "text": "Damn right I am. I saw her live."
+   },
+   {
+    "speaker": "A",
+    "text": "I saw her live in October in Pittsburgh."
+   },
+   {
+    "speaker": "B",
+    "text": "Ah, yes, yes, yes."
+   },
+   {
+    "speaker": "A",
+    "text": "All right."
+   },
+   {
+    "speaker": "A",
+    "text": "Well."
+   },
+   {
+    "speaker": "B",
+    "text": "I don't like her concerts. I was like, what is this? This is not a concert."
+   },
+   {
+    "speaker": "A",
+    "text": "They were so tough. They were so tough."
+   },
+   {
+    "speaker": "B",
+    "text": "You nasty."
+   },
+   {
+    "speaker": "A",
+    "text": "All right, well, it was."
+   },
+   {
+    "speaker": "B",
+    "text": "You are a nasty person."
+   },
+   {
+    "speaker": "B",
+    "text": "And you try to be a paralegal? That's crazy."
+   },
+   {
+    "speaker": "A",
+    "text": "I just like her music."
+   },
+   {
+    "speaker": "B",
+    "text": "You said you like her concert too. You said that's tough."
+   },
+   {
+    "speaker": "B",
+    "text": "That's what she said."
+   },
+   {
+    "speaker": "A",
+    "text": "It was tough."
+   },
+   {
+    "speaker": "A",
+    "text": "I was next to a bunch of gay guys. They were very, very fun."
+   }
+  ],
+  "context_clip": "172e9b8b0ecf.opus",
+  "target_clip": "8d114fa65d42.opus",
+  "target_text": "All right, well, it was nice talking to you.",
+  "target_speaker": "A",
+  "options": [
+   "Thanking warmly",
+   "Sarcastic",
+   "Hesitant, unsure",
+   "Brushing it off, dismissive"
+  ]
+ },
+ {
+  "trial_id": "cv2_041",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "But there is something, I think, kind of organized and maybe a little bit tight about being punctual. So, yeah. I don't know."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I think they're both beneficial, but being asked really which one is better, I'm going with flexible, and I'm definitely way more flexible than I was when I was younger. And I love that. It came naturally. You know how people be like, hey, chill out, relax, be flexible. It just doesn't really work that way. You have to find it yourself."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, especially if you're a tightly wound person, you know, it'd be tough to go at the punch, as one says."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, that is very true. A really good point."
+   }
+  ],
+  "context_clip": "6d727fd6a467.opus",
+  "target_clip": "140e552675a4.opus",
+  "target_text": "Yes. And I'll. Okay. Sounds great.",
+  "target_speaker": "A",
+  "options": [
+   "Agreeing enthusiastically",
+   "Sarcastic",
+   "Reluctantly giving in",
+   "Hesitant, unsure"
+  ]
+ },
+ {
+  "trial_id": "cv2_042",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Doesn't he also climb barefoot or something? Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I I think he does."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, that"
+   },
+   {
+    "speaker": "A",
+    "text": "So it's, I don- I don't know, I think like I knew about that guy, so I feel like Alex Honnold climbing Taipei 101 was less impressive because this old Frenchman does it"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, yeah, honestly. And I"
+   },
+   {
+    "speaker": "A",
+    "text": "on a day-to-day basis."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, and"
+   },
+   {
+    "speaker": "B",
+    "text": "I don't think Alex Honnold ever did any sort of like"
+   },
+   {
+    "speaker": "B",
+    "text": "skyscraper stuff beforehand, so this was something completely new to him, but"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, that that's true."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, climbing"
+   },
+   {
+    "speaker": "B",
+    "text": "climbing barefoot just I I can't even can't even imagine. It's it's already painful enough climbing in the in the climbing shoes."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah. And I imagine, uh, climbing metal is a different experience, too. I wonder if you had to worry about like how hot the surface got. But is that something you face? I know you said you mostly climb in gyms or bouldering. Is that something you need to watch out for, climbing outside?"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Uh,"
+   },
+   {
+    "speaker": "A",
+    "text": "Like how hot the rock face can get?"
+   },
+   {
+    "speaker": "B",
+    "text": "I wouldn't say"
+   }
+  ],
+  "context_clip": "360579812523.opus",
+  "target_clip": "af4391413ae6.opus",
+  "target_text": "No, okay, yeah.",
+  "target_speaker": "A",
+  "options": [
+   "Reluctantly giving in",
+   "Acknowledging, just following along",
+   "Suddenly realising",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_043",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "and all"
+   },
+   {
+    "speaker": "A",
+    "text": "what's a"
+   },
+   {
+    "speaker": "A",
+    "text": "Well, you've got to put things in the bonnet,"
+   },
+   {
+    "speaker": "A",
+    "text": "and we call it a lift, not an elevator."
+   },
+   {
+    "speaker": "B",
+    "text": "A lift?"
+   },
+   {
+    "speaker": "A",
+    "text": "We call it a lift, and you've got to line up in a queue."
+   },
+   {
+    "speaker": "B",
+    "text": "What's the queue?"
+   },
+   {
+    "speaker": "A",
+    "text": "The queue is lining up. That's what we call it, a queue."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "So we're going to queue for the lift?"
+   },
+   {
+    "speaker": "A",
+    "text": "We're going to queue for the lift,"
+   },
+   {
+    "speaker": "A",
+    "text": "and put the stuff in the bonnet, which is the trunk,"
+   },
+   {
+    "speaker": "A",
+    "text": "as you call it a trunk. Yeah, it took me a while to, uh, understand Canadian. Oh, my gosh."
+   },
+   {
+    "speaker": "A",
+    "text": "I came and I spoke the Queen's English, and"
+   },
+   {
+    "speaker": "A",
+    "text": "people are saying they can't understand me."
+   },
+   {
+    "speaker": "B",
+    "text": "All right."
+   },
+   {
+    "speaker": "A",
+    "text": "No, you all speak Canadian, eh?"
+   },
+   {
+    "speaker": "A",
+    "text": "Eh?"
+   }
+  ],
+  "context_clip": "69e1a4469306.opus",
+  "target_clip": "cbf2eabd675b.opus",
+  "target_text": "Oh, my gosh.",
+  "target_speaker": "A",
+  "options": [
+   "Grossed out, protesting",
+   "Surprised, astonished",
+   "Complaining, exasperated",
+   "Scared, alarmed"
+  ]
+ },
+ {
+  "trial_id": "cv2_044",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "And how do we speak?"
+   },
+   {
+    "speaker": "B",
+    "text": "Like a human."
+   },
+   {
+    "speaker": "A",
+    "text": "So, I thought it was 15-minute slots."
+   },
+   {
+    "speaker": "A",
+    "text": "So, when you say an hour, when you come on to the platform like we are now, do you speak for 15 minutes and then if you want to, you sign out? Or does it keep assigning you people for an hour?"
+   },
+   {
+    "speaker": "B",
+    "text": "Kind of more about the second part, what you said."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "B",
+    "text": "I think after you get into like a slot, like a queue."
+   }
+  ],
+  "context_clip": "bf93ab46de7e.opus",
+  "target_clip": "66b414220f4a.opus",
+  "target_text": "And then whoever comes in after you or whatever is just randomly assigned to you.",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Explaining patiently",
+   "Asking in disbelief",
+   "Asking for confirmation"
+  ]
+ },
+ {
+  "trial_id": "cv2_045",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "And like I said, here's 30 hours of work. We might not pay you."
+   },
+   {
+    "speaker": "B",
+    "text": "mmmm"
+   },
+   {
+    "speaker": "A",
+    "text": "So, yeah, that's what LinkedIn is coming to."
+   },
+   {
+    "speaker": "A",
+    "text": "So, yeah, you've got to be careful."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, for sure."
+   },
+   {
+    "speaker": "A",
+    "text": "yeah"
+   },
+   {
+    "speaker": "B",
+    "text": "It's cool that you're a chemist."
+   },
+   {
+    "speaker": "A",
+    "text": "No, it's not. It was a waste of time."
+   },
+   {
+    "speaker": "A",
+    "text": "If I'd known, no, it was a complete waste. If I'd known any better, I would have hopped on a shrimp and lobster boat. I would have taken a handful of cash, and I'd be in Belgium right now."
+   },
+   {
+    "speaker": "B",
+    "text": "No."
+   },
+   {
+    "speaker": "A",
+    "text": "This is a waste."
+   },
+   {
+    "speaker": "A",
+    "text": "So I don't know if you need any chemistry updates. I might be able to give you some. I'm so rusty."
+   },
+   {
+    "speaker": "A",
+    "text": "Where are you at? Where am I calling or podcasting? where"
+   },
+   {
+    "speaker": "B",
+    "text": "The East Coast."
+   }
+  ],
+  "context_clip": "eb3b07c250b1.opus",
+  "target_clip": "2afdf2cbe7eb.opus",
+  "target_text": "Okay. All right. Yeah, we can't mention location.",
+  "target_speaker": "A",
+  "options": [
+   "Suddenly realising",
+   "Sarcastic",
+   "Warning urgently",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_046",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Mhm."
+   },
+   {
+    "speaker": "A",
+    "text": "You know, you're kind of guessing. So, uh I would say in Malaysia, like uh you're you get told what to do just like all the time. Like if you're turning right, there's a traffic light that explicitly tells you like, yes, you can turn right right now, it's green. And but over here, it's more like, mm it's like red, but you can turn right. Or, um or like you're looking out for pedestrians as you're turning, or um yeah, if you're in a"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, wow."
+   },
+   {
+    "speaker": "B",
+    "text": "Right, yeah, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "what do you call that? Like cert- like a T-junction? I I didn't know like intersec- crossroads, like if you're at a crossroad."
+   },
+   {
+    "speaker": "B",
+    "text": "You really just threw the term T-junction at me. Like I I'm like, uh T-junction, have have I heard those terms together uh in my years on this planet? Um,"
+   },
+   {
+    "speaker": "A",
+    "text": "I'm sorry."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, I'm sorry, do we not use that here?"
+   },
+   {
+    "speaker": "B",
+    "text": "well, uh you know if if someone asked me if I use T-junction uh on a daily basis, can- I don't know if I'd say yes to that question."
+   }
+  ],
+  "context_clip": "58be26b4bf75.opus",
+  "target_clip": "0d5f44c19a01.opus",
+  "target_text": "Oh, what is it? What is it then?",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Asking a genuine question",
+   "Demanding, ordering",
+   "Scared, alarmed"
+  ]
+ },
+ {
+  "trial_id": "cv2_047",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "And then,"
+   },
+   {
+    "speaker": "A",
+    "text": "um if we really need more room, then we'll get a we'll get a shelf, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "we figure it out later."
+   },
+   {
+    "speaker": "B",
+    "text": "We could do that. We could do that, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Right?"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "That's a good plan."
+   },
+   {
+    "speaker": "A",
+    "text": "What other things in the bathroom"
+   },
+   {
+    "speaker": "A",
+    "text": "you know, do we need to think about?"
+   },
+   {
+    "speaker": "A",
+    "text": "There's the different options. I wanted to talk about the um"
+   },
+   {
+    "speaker": "A",
+    "text": "for the towels, like the towel racks."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Because, you know,"
+   },
+   {
+    "speaker": "B",
+    "text": "What color do you want?"
+   },
+   {
+    "speaker": "A",
+    "text": "definitely chrome to match, but"
+   },
+   {
+    "speaker": "A",
+    "text": "in terms of the shapes of the towels okay, like or the shapes of the towel racks, like do you like the bar,"
+   },
+   {
+    "speaker": "A",
+    "text": "you know, the bar towel rack or do you like the ones where it's like a hook"
+   },
+   {
+    "speaker": "A",
+    "text": "that you hook the towel on?"
+   },
+   {
+    "speaker": "B",
+    "text": "I think the"
+   },
+   {
+    "speaker": "B",
+    "text": "the hooks make more sense."
+   }
+  ],
+  "context_clip": "8feff3acc238.opus",
+  "target_clip": "bde72102c4e4.opus",
+  "target_text": "They make more sense?",
+  "target_speaker": "A",
+  "options": [
+   "Asking in disbelief",
+   "Thinking aloud",
+   "Asking a genuine question",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_048",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "We got hit really bad last Sunday."
+   },
+   {
+    "speaker": "A",
+    "text": "What borough are you from, Queens?"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm from the Bronx."
+   },
+   {
+    "speaker": "B",
+    "text": "Where are you?"
+   },
+   {
+    "speaker": "A",
+    "text": "No way, gang, me too."
+   },
+   {
+    "speaker": "B",
+    "text": "What part?"
+   },
+   {
+    "speaker": "A",
+    "text": "I'm from Riverdale. Where are you from?"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm from Park, so I'm east of you."
+   },
+   {
+    "speaker": "A",
+    "text": "That's so crazy. That's like what, the two train, three train?"
+   },
+   {
+    "speaker": "B",
+    "text": "Two and a five."
+   },
+   {
+    "speaker": "A",
+    "text": "Two and the five. Oh, wow. That's so funny. You're like right there by my brother. You might know my brother. That's so funny."
+   },
+   {
+    "speaker": "B",
+    "text": "Well, so, yeah, so you're by the one train, I guess."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I'm directly over the one joint. That's so funny."
+   },
+   {
+    "speaker": "B",
+    "text": "Small world. That's cool."
+   },
+   {
+    "speaker": "B",
+    "text": "Good to talk to a fellow Blonks person."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, everybody else has been from, like, St. Louis or Africa."
+   },
+   {
+    "speaker": "B",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, all over."
+   },
+   {
+    "speaker": "A",
+    "text": "It's cool talking to other people, but I can do that here, too. You know, New York City, after all."
+   },
+   {
+    "speaker": "B",
+    "text": "Absolutely. I totally agree. Yeah, so it's good to see the snow melting, and it's almost all gone. And, yeah, I don't know if you saw the forecast. Later on, the weather's going to be like in the 50s and 60s."
+   }
+  ],
+  "context_clip": "fc19c1f1698e.opus",
+  "target_clip": "45198d508227.opus",
+  "target_text": "Yeah, the whole week is supposed to be like 60 degrees.",
+  "target_speaker": "A",
+  "options": [
+   "Sarcastic",
+   "Complaining, exasperated",
+   "Asking for confirmation",
+   "Agreeing enthusiastically"
+  ]
+ },
+ {
+  "trial_id": "cv2_049",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "They're definitely doing New York."
+   },
+   {
+    "speaker": "A",
+    "text": "There's no doubt about it. I mean, they're definitely doing like LA, New York, and then they go back home and they're doing Toronto and then Vancouver. And now they..."
+   },
+   {
+    "speaker": "B",
+    "text": "Are they Canadian?"
+   },
+   {
+    "speaker": "A",
+    "text": "What?"
+   },
+   {
+    "speaker": "B",
+    "text": "Are they Canadian?"
+   },
+   {
+    "speaker": "A",
+    "text": "No."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, they are Canadian."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "You didn't know that?"
+   },
+   {
+    "speaker": "B",
+    "text": "You know, no, but it's so funny because I recently watched Canada's Drag Race and the music that they use for the lip syncs are all Canadian musicians."
+   },
+   {
+    "speaker": "B",
+    "text": "And that's how I found out that Avril Lavigne is Canadian. I was like, why do they keep playing Avril Lavigne songs? So I looked it up and it's like the first time in my over 30 years of life."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, yeah, yeah, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "That's when I found out she's Canadian."
+   },
+   {
+    "speaker": "A",
+    "text": "She's Canadian."
+   },
+   {
+    "speaker": "A",
+    "text": "I mean, a lot of people, you know."
+   }
+  ],
+  "context_clip": "156f0e200caf.opus",
+  "target_clip": "d1ed858fb927.opus",
+  "target_text": "Yeah, for sure.",
+  "target_speaker": "A",
+  "options": [
+   "Acknowledging, just following along",
+   "Agreeing enthusiastically",
+   "Agreeing reluctantly",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_050",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "You have to kind of think about what do you consider a backup space?"
+   },
+   {
+    "speaker": "A",
+    "text": "It's like a very open-ended question."
+   },
+   {
+    "speaker": "A",
+    "text": "Like if we're talking, yeah, like shelter, movement, mood, supplies, and different comfort needs."
+   },
+   {
+    "speaker": "B",
+    "text": "It is."
+   },
+   {
+    "speaker": "A",
+    "text": "What do we think? So shelter for sure is that that's covered."
+   },
+   {
+    "speaker": "A",
+    "text": "Movement."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, so we discussed that."
+   },
+   {
+    "speaker": "B",
+    "text": "And then movement, well, I guess you want to make sure that it's large enough. Like you were saying, like a park or what have you."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "And I have a big, you know, fairly large backyard, so there's lots of room."
+   },
+   {
+    "speaker": "B",
+    "text": "But then you're going to do mood, like what, music and..."
+   },
+   {
+    "speaker": "B",
+    "text": "But then you're going to do mood, like what, music and..."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, like I guess the energy, right? And I feel like that's the main thing. If it's a party, invite people who like each other."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, like I guess the energy, right? And I feel like that's the main thing. If it's a party, invite people who like each other."
+   },
+   {
+    "speaker": "A",
+    "text": "I think that's the biggest thing."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah. Oh, gosh, that's so important."
+   },
+   {
+    "speaker": "A",
+    "text": "Like, yeah, I have had so many cases where we would have a party and it was like, oh, yeah, Ryan's coming."
+   }
+  ],
+  "context_clip": "204b0f4a3793.opus",
+  "target_clip": "3836e98bc413.opus",
+  "target_text": "Ryan's ex-girlfriend is also coming because this guy is dating her now.",
+  "target_speaker": "A",
+  "options": [
+   "Announcing excitedly",
+   "Telling a story",
+   "Warning urgently",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_051",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "I haven't gotten anything rejected, though."
+   },
+   {
+    "speaker": "A",
+    "text": "Like."
+   },
+   {
+    "speaker": "B",
+    "text": "Ah"
+   },
+   {
+    "speaker": "A",
+    "text": "Specifically rejected yeah it's just like this is just like you know optional for you to talk about i thought"
+   },
+   {
+    "speaker": "B",
+    "text": "That's what I thought yesterday. So I didn't do it."
+   },
+   {
+    "speaker": "A",
+    "text": "yeah yeah i yeah i i think it might have been something else there's like a quality issue like it might be like mic issues engagement stuff like that there's other issues but i don't think you have to talk about something specific"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, okay."
+   },
+   {
+    "speaker": "A",
+    "text": "I thought, but I could be wrong."
+   },
+   {
+    "speaker": "A",
+    "text": "I'm going to actually check that out and ask something because, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Well, if it worked for you, I mean, like I said, I did a whole 15-minute conversation, but maybe I just was the yapper."
+   },
+   {
+    "speaker": "B",
+    "text": "I'm like, come on, you didn't let anyone else talk."
+   },
+   {
+    "speaker": "A",
+    "text": "No, I'm the same way. I'm the yapper in the conversations."
+   },
+   {
+    "speaker": "A",
+    "text": "So that's, I don't know."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, God."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, if this is a bad one for you, I'm so sorry."
+   }
+  ],
+  "context_clip": "bddf61796577.opus",
+  "target_clip": "d8ef7de6c76a.opus",
+  "target_text": "Because I don't even know who to talk to.",
+  "target_speaker": "A",
+  "options": [
+   "Scared, alarmed",
+   "Defensive, justifying oneself",
+   "Complaining, exasperated",
+   "Stating matter-of-factly"
+  ]
+ },
+ {
+  "trial_id": "cv2_052",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Hello?"
+   },
+   {
+    "speaker": "B",
+    "text": "Hello."
+   },
+   {
+    "speaker": "A",
+    "text": "Hey, what's up?"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm good."
+   },
+   {
+    "speaker": "A",
+    "text": "All right."
+   },
+   {
+    "speaker": "A",
+    "text": "So."
+   },
+   {
+    "speaker": "A",
+    "text": "Anything you want to talk about?"
+   },
+   {
+    "speaker": "A",
+    "text": "Anything about games, anime, hobbies?"
+   },
+   {
+    "speaker": "B",
+    "text": "You know, I don't really watch much anime."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean, I heard about it."
+   },
+   {
+    "speaker": "B",
+    "text": "I guess I'm more so chill, laid back, drink coffee."
+   },
+   {
+    "speaker": "B",
+    "text": "I guess I'm more so chill, laid back, drink coffee."
+   },
+   {
+    "speaker": "B",
+    "text": "drink coffee. That's my thing."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Just focus on that."
+   },
+   {
+    "speaker": "B",
+    "text": "Just focus on that."
+   },
+   {
+    "speaker": "B",
+    "text": "Just focus on that."
+   },
+   {
+    "speaker": "B",
+    "text": "And that's pretty much it."
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   }
+  ],
+  "context_clip": "47ca4efa8b94.opus",
+  "target_clip": "135c92f5a33c.opus",
+  "target_text": "I mean, it's kind of understandable.",
+  "target_speaker": "A",
+  "options": [
+   "Defensive, justifying oneself",
+   "Sarcastic",
+   "Sympathising",
+   "Acknowledging, just following along"
+  ]
+ },
+ {
+  "trial_id": "cv2_053",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Yeah, I definitely agree with you on that because honestly being it because a good mixture of both is, you know, you know, it's really good to be able to be, you know, of course, very punctual. Someone who's very just like on time by the books and certain aspects, but also pretty flexible. Like you said, you know, like, yeah, it's good to be on time, but sometimes, you know, all the time you got to like do this or sometimes you have to be like, oh, OK, let me."
+   },
+   {
+    "speaker": "B",
+    "text": "Let me kind of like work this into my schedule. Like I wasn't able to really just do this or I'm kind of busy here, but let me see if I can kind of work with you on this. So you can really accommodate the other person, kind of build to a little compromise that you guys may have and be able to, I guess, flexibility could be like a way of adapting or evolving, you know, in that kind of sense."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Umm"
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   }
+  ],
+  "context_clip": "376a04f786f0.opus",
+  "target_clip": "c1bba33fc68b.opus",
+  "target_text": "Have you ever, like, had to reschedule something?",
+  "target_speaker": "A",
+  "options": [
+   "Asking a genuine question",
+   "Asking in disbelief",
+   "Defensive, justifying oneself",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_054",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "I've never, yeah, I've never done it for two hours."
+   },
+   {
+    "speaker": "A",
+    "text": "My first time was Sunday. I did it for like one hour."
+   },
+   {
+    "speaker": "B",
+    "text": "And then if I may ask you, how long did it take to get paid?"
+   },
+   {
+    "speaker": "B",
+    "text": "Have you gotten paid for that yet or no?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I got paid earlier today."
+   },
+   {
+    "speaker": "A",
+    "text": "It takes two days."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, okay."
+   },
+   {
+    "speaker": "B",
+    "text": "So that's not bad."
+   },
+   {
+    "speaker": "A",
+    "text": "Why is this one not working?"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, my God."
+   },
+   {
+    "speaker": "B",
+    "text": "Maybe because it's close to midnight."
+   },
+   {
+    "speaker": "A",
+    "text": "That's so weird."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, now it works."
+   },
+   {
+    "speaker": "A",
+    "text": "Now it works."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, my."
+   },
+   {
+    "speaker": "A",
+    "text": "Yay."
+   },
+   {
+    "speaker": "B",
+    "text": "Let's visit the website."
+   }
+  ],
+  "context_clip": "d1944cc96f66.opus",
+  "target_clip": "b77d50b5a5dc.opus",
+  "target_text": "I already know about this one, bro. I'm not doing that again.",
+  "target_speaker": "A",
+  "options": [
+   "Scared, alarmed",
+   "Complaining, exasperated",
+   "Joking around",
+   "Venting angrily"
+  ]
+ },
+ {
+  "trial_id": "cv2_055",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "I mean, that's what I do."
+   },
+   {
+    "speaker": "A",
+    "text": "Honestly, are you on streaming services at all?"
+   },
+   {
+    "speaker": "B",
+    "text": "um"
+   },
+   {
+    "speaker": "B",
+    "text": "No, I don't really do streaming."
+   },
+   {
+    "speaker": "B",
+    "text": "Just do like projects. People set me up, hit me."
+   },
+   {
+    "speaker": "A",
+    "text": "No."
+   },
+   {
+    "speaker": "A",
+    "text": "That's cool."
+   },
+   {
+    "speaker": "B",
+    "text": "I do live music sessions too. So I do lounges."
+   },
+   {
+    "speaker": "B",
+    "text": "I live in New York. So I just try to stay active. I go to lounges. I go to open mics."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, nice."
+   },
+   {
+    "speaker": "B",
+    "text": "Sometimes."
+   },
+   {
+    "speaker": "A",
+    "text": "The lounges there are so nice."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, so like sometimes they want to see like, I guess like projects for yourself, like your own portfolio."
+   },
+   {
+    "speaker": "B",
+    "text": "So I just started, you know, just started creating like, you know, solo projects where I'm like, you know, just have my own little composition and stuff."
+   },
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "B",
+    "text": "So, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Like, you cut out there, what was that you saying?"
+   },
+   {
+    "speaker": "B",
+    "text": "Is it where?"
+   },
+   {
+    "speaker": "A",
+    "text": "I just didn't hear the last word that you said."
+   },
+   {
+    "speaker": "A",
+    "text": "You cut out."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, compositions. Yeah, I just have my own little compositions."
+   },
+   {
+    "speaker": "A",
+    "text": "Nice."
+   },
+   {
+    "speaker": "B",
+    "text": "I just bring it up to the stage and create little theatrics, you know."
+   },
+   {
+    "speaker": "A",
+    "text": "That's cool."
+   }
+  ],
+  "context_clip": "b63176677263.opus",
+  "target_clip": "8a364e1f8aae.opus",
+  "target_text": "Hey, you gotta keep people entertained.",
+  "target_speaker": "A",
+  "options": [
+   "Demanding, ordering",
+   "Complaining, exasperated",
+   "Joking around",
+   "Defensive, justifying oneself"
+  ]
+ },
+ {
+  "trial_id": "cv2_056",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Cool."
+   },
+   {
+    "speaker": "B",
+    "text": "Do you like to like actually like read the comic books or is it only about the movies for you?"
+   },
+   {
+    "speaker": "A",
+    "text": "I, I'm, it's just some, the movies for me, my husband, he actually reads the comics."
+   },
+   {
+    "speaker": "A",
+    "text": "So like, he'll, he'll definitely inform me about something I don't know about."
+   },
+   {
+    "speaker": "A",
+    "text": "But I never, you know, I never got into the comic scene. Like I was in a child where my, you know, like my parents did me, I never actually got into comics. So I don't even know if I would even like it or not."
+   },
+   {
+    "speaker": "A",
+    "text": "Because I never got a chance."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Did you collect anything that was like comics? Were you into trading cards or anything when you were a kid?"
+   },
+   {
+    "speaker": "A",
+    "text": "I'm going to say I'm a millennial, so we only had the typical Pokemon cards growing up."
+   },
+   {
+    "speaker": "B",
+    "text": "Well, hey, there ain't nothing wrong with that."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "67dbf9e3322b.opus",
+  "target_clip": "20c557d1151f.opus",
+  "target_text": "Yeah, yeah, yeah.",
+  "target_speaker": "A",
+  "options": [
+   "Brushing it off, dismissive",
+   "Reluctantly giving in",
+   "Sarcastic",
+   "Agreeing enthusiastically"
+  ]
+ },
+ {
+  "trial_id": "cv2_057",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "The slice of pizza, I got to have that."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, bro."
+   },
+   {
+    "speaker": "A",
+    "text": "$1.50 slice can't go wrong."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, that's it, right?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yep."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, yeah, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I mean, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "um"
+   },
+   {
+    "speaker": "A",
+    "text": "What's it called?"
+   },
+   {
+    "speaker": "A",
+    "text": "Any other underrated places?"
+   },
+   {
+    "speaker": "B",
+    "text": "Let me underrated."
+   },
+   {
+    "speaker": "B",
+    "text": "um"
+   },
+   {
+    "speaker": "B",
+    "text": "Let's see."
+   },
+   {
+    "speaker": "B",
+    "text": "What else? Underrated, like, I would probably say, as far as, like, when you mean underrated, like, as far as, like, to do certain type of things or just, like,"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I mean, both."
+   },
+   {
+    "speaker": "A",
+    "text": "I'm going off the prompt here, so I'm talking about the topic. So I'm just trying to."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "B",
+    "text": "I'll probably say, like, D.C., Maryland."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean, if people like to do crab."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, DC?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "I think there's a lot of cultural things to do over there, as well as, like, kind of Baltimore."
+   },
+   {
+    "speaker": "B",
+    "text": "I know people like seafood and stuff like that. That's definitely a place, kind of underrated place to go to. So that would probably be my go-to as far as, like, underrated in the United States."
+   },
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "That's right, right, right."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "edd413b99e13.opus",
+  "target_clip": "444a15b47a7e.opus",
+  "target_text": "Or like the Maryland crabs and stuff.",
+  "target_speaker": "A",
+  "options": [
+   "Acknowledging, just following along",
+   "Proposing enthusiastically",
+   "Asking for confirmation",
+   "Grossed out, protesting"
+  ]
+ },
+ {
+  "trial_id": "cv2_058",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Where is the vividness?"
+   },
+   {
+    "speaker": "A",
+    "text": "It was just other than the humidity, it was very low. It was wonderful."
+   },
+   {
+    "speaker": "A",
+    "text": "But there were some parts I'm like, am I wasting my time here?"
+   },
+   {
+    "speaker": "A",
+    "text": "I wanted to visit this, this and this. And it looks just like something I wanted to go to the Wild West. And then all I have is these muted colors and and. And things, you know, I didn't enjoy."
+   },
+   {
+    "speaker": "B",
+    "text": "Right, right."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, so that was part of that was a waste of time because that means they just didn't give you the right places in Arizona to visit so that you could see some green."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, but I chose the places, see?"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, okay."
+   },
+   {
+    "speaker": "A",
+    "text": "But I've never been there. I just did like a YouTube Google thing."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, yes."
+   },
+   {
+    "speaker": "A",
+    "text": "It might have been better if I left it open and went in my car and just, oh, look at that small town. I see all the antique cars."
+   },
+   {
+    "speaker": "B",
+    "text": "Explore it."
+   }
+  ],
+  "context_clip": "798aba9dbc3b.opus",
+  "target_clip": "583b5048175d.opus",
+  "target_text": "Oh, look at that. There's trailers over there that are from the 1970s.",
+  "target_speaker": "A",
+  "options": [
+   "Grossed out, protesting",
+   "Announcing excitedly",
+   "Stating matter-of-factly",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_059",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yeah, and I'm really not like that."
+   },
+   {
+    "speaker": "A",
+    "text": "And I could have been, I guess."
+   },
+   {
+    "speaker": "A",
+    "text": "But there is something, and you're very right, and this used to be, this would have been, been considered what you're saying by a lot of people five or ten years ago of like oh that just is conspiracy stuff they're not watching you they're not listening to you well yes they are"
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "I mean I've I've said something to my husband so random in the living room and pick up your phone and there's Google hitting you"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "with all of that. Like, hey, I wonder if we should get a little white bunny."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "And then everything is white bunnies on Google in three or four minutes."
+   },
+   {
+    "speaker": "B",
+    "text": "And it's like, did we consent to that?"
+   },
+   {
+    "speaker": "B",
+    "text": "I don't remember consenting to that."
+   }
+  ],
+  "context_clip": "80c1f676f89d.opus",
+  "target_clip": "c1976f76d497.opus",
+  "target_text": "Yes, and that's, yeah.",
+  "target_speaker": "A",
+  "options": [
+   "Hesitant, unsure",
+   "Agreeing reluctantly",
+   "Agreeing enthusiastically",
+   "Brushing it off, dismissive"
+  ]
+ },
+ {
+  "trial_id": "cv2_060",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "It has to have a cute face though. If it doesn't have a cute face, then it's not going to feel as good."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay, I'll see if I can find anything."
+   },
+   {
+    "speaker": "A",
+    "text": "I was surprised."
+   },
+   {
+    "speaker": "A",
+    "text": "Let me just be quiet."
+   },
+   {
+    "speaker": "A",
+    "text": "Be quiet before I give it away."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, but..."
+   },
+   {
+    "speaker": "A",
+    "text": "I keep hearing a clicking noise."
+   },
+   {
+    "speaker": "B",
+    "text": "What, on my end?"
+   },
+   {
+    "speaker": "A",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "It's like static kind of. It's like clicking constantly."
+   },
+   {
+    "speaker": "B",
+    "text": "You still hear it?"
+   },
+   {
+    "speaker": "A",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "It's almost like tapping."
+   },
+   {
+    "speaker": "B",
+    "text": "Maybe it's my fan, but I actually wouldn't expect it to be my fan."
+   },
+   {
+    "speaker": "A",
+    "text": "Do you think everything is plugged in completely?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, everything is plugged in."
+   },
+   {
+    "speaker": "A",
+    "text": "That's weird."
+   },
+   {
+    "speaker": "B",
+    "text": "Did it just start?"
+   },
+   {
+    "speaker": "A",
+    "text": "Well, no, it's been like going the whole time."
+   }
+  ],
+  "context_clip": "803b66b41188.opus",
+  "target_clip": "94c19a59b614.opus",
+  "target_text": "But I guess it should be fine, hopefully.",
+  "target_speaker": "A",
+  "options": [
+   "Reassuring, comforting",
+   "Scared, alarmed",
+   "Sarcastic",
+   "Brushing it off, dismissive"
+  ]
+ },
+ {
+  "trial_id": "cv2_061",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "B",
+    "text": "Your finances, you're on Noom, you're doing this."
+   },
+   {
+    "speaker": "B",
+    "text": "So for me, in my personal opinion, that is not something that I am wildly interested in doing is having technology track my daily life. I think it's tracking anything and everything anyway."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "But there does feel like there's something off about that to me. I can't really put it into words."
+   },
+   {
+    "speaker": "A",
+    "text": "mm-hm.."
+   },
+   {
+    "speaker": "B",
+    "text": "And maybe that has to do with, like, for me..."
+   },
+   {
+    "speaker": "B",
+    "text": "I would have less awareness and less sort of autonomy in my normal doing things if I thought I was being tracked."
+   },
+   {
+    "speaker": "B",
+    "text": "Does that make any sense?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, and I often think about this, about how we are all being tracked."
+   },
+   {
+    "speaker": "B",
+    "text": "Mm-hmm."
+   }
+  ],
+  "context_clip": "b5ed3122a2f2.opus",
+  "target_clip": "ab7079e279ac.opus",
+  "target_text": "And we can control it to a limited extent.",
+  "target_speaker": "A",
+  "options": [
+   "Thinking aloud",
+   "Sarcastic",
+   "Reassuring, comforting",
+   "Asking for confirmation"
+  ]
+ },
+ {
+  "trial_id": "cv2_062",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "So all the like no stores that nobody wants to go to in this place, they only come here like old people shop in this part of it."
+   },
+   {
+    "speaker": "A",
+    "text": "Wait a minute. Are you in the Galleria or are you in Burbank?"
+   },
+   {
+    "speaker": "B",
+    "text": "I don't know anymore. I think I'm in Burbank, dude."
+   }
+  ],
+  "context_clip": "cf3e0bcab9fb.opus",
+  "target_clip": "3c3b5af4fc4c.opus",
+  "target_text": "You were supposed to meet me at the Galleria.",
+  "target_speaker": "A",
+  "options": [
+   "Explaining patiently",
+   "Teasing playfully",
+   "Asking for confirmation",
+   "Venting angrily"
+  ]
+ },
+ {
+  "trial_id": "cv2_063",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Oh, okay. Sorry."
+   },
+   {
+    "speaker": "A",
+    "text": "No worries."
+   },
+   {
+    "speaker": "B",
+    "text": "So I have a question because I am so confused about this whole thing. So I have a question because I am so confused about this whole thing."
+   },
+   {
+    "speaker": "B",
+    "text": "So I just came across it like a couple hours ago and I was like, okay, what is this about?"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "B",
+    "text": "So I tried filling out like some of the information on the profile and it won't even save it."
+   },
+   {
+    "speaker": "B",
+    "text": "So I have no idea what's going on."
+   },
+   {
+    "speaker": "B",
+    "text": "And like, I don't even know how they would pay out or how much they pay out or nothing."
+   },
+   {
+    "speaker": "B",
+    "text": "And like, I don't even know how they would pay out or how much they pay out or nothing. Like, I just, I was like, I guess I'll give this a try."
+   },
+   {
+    "speaker": "B",
+    "text": "I have no idea what I'm doing, but."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, I can help you with that."
+   },
+   {
+    "speaker": "B",
+    "text": "Good."
+   },
+   {
+    "speaker": "A",
+    "text": "Actually, let's see."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, it just brings me to the topic of actually what you're needing help with."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, it just brings me to the topic of actually what you're needing help with."
+   },
+   {
+    "speaker": "A",
+    "text": "So up in the right hand corner, there's this light bulb that you click on that."
+   },
+   {
+    "speaker": "B",
+    "text": "Uh-huh."
+   }
+  ],
+  "context_clip": "c5f1fb39b4ba.opus",
+  "target_clip": "71d4c119a3a7.opus",
+  "target_text": "And it says, choose one skill to learn together.",
+  "target_speaker": "A",
+  "options": [
+   "Surprised, astonished",
+   "Announcing excitedly",
+   "Explaining patiently",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_064",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Have you ever brought a book or brought your phone out? Newspaper? Something to keep you stimulated? Ten years? N-"
+   },
+   {
+    "speaker": "B",
+    "text": "[Laughs] I've [laughs] I've not read a book in like 10 years. [Laughs] I- I- I- I've been reading Atomic Habits for James Clear for the like, I'm on I'm on page like, like 35. And I've been reading this book for like over two years. [Laughs] It's like one page a year kind of situation. I can't. I can't. That's just-"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Uh-huh."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh. You're like... [sigh] You're-"
+   },
+   {
+    "speaker": "A",
+    "text": "No, I believe you're a good reader."
+   },
+   {
+    "speaker": "B",
+    "text": "Look, I think that-"
+   },
+   {
+    "speaker": "A",
+    "text": "You're telling me you can make all these itineraries for your trips, but you can't read a book? Come on."
+   },
+   {
+    "speaker": "B",
+    "text": "I- I- I- I actually can't, man. Like it's just like, I'm not that kind of guy. Like look uh listen, by all by all means respect, like if you are the kind of person to like just read a book on the beach side, cool. Super cool. I can't. I can't. And so, I think that, look, if we're going to make this, if we're gonna make this trip happen and work,"
+   },
+   {
+    "speaker": "A",
+    "text": "Coolest person."
+   },
+   {
+    "speaker": "B",
+    "text": "W-w-w-we just got to find the middle ground, you know, we'll have a little bit of both."
+   }
+  ],
+  "context_clip": "9330e5961bc8.opus",
+  "target_clip": "14ddb2f2a82d.opus",
+  "target_text": "Let's just agree to disagree.",
+  "target_speaker": "A",
+  "options": [
+   "Venting angrily",
+   "Teasing playfully",
+   "Suggesting tentatively",
+   "Reluctantly giving in"
+  ]
+ },
+ {
+  "trial_id": "cv2_065",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yeah, you're absolutely right. You know, it's kind of what I help them out with. You know, a couple of the sequencing, I mean, I'm predicting, or whatever you want to call it."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, I think because there is like, say, betting, I think there's just so much money involved in it that it's just kind of like you don't know anymore."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I mean, I've seen, like, I study a lot of patterns and sequences."
+   },
+   {
+    "speaker": "A",
+    "text": "I mean, most humans do."
+   },
+   {
+    "speaker": "A",
+    "text": "But as far as sports, I can easily kind of, like, tell when the favor is..."
+   },
+   {
+    "speaker": "A",
+    "text": "It's not really about the sportsmanship most of the time. Like, sometimes..."
+   },
+   {
+    "speaker": "A",
+    "text": "I can tell by the crowd or just like a lot of intervals that play and factors that help me predict the outcome of many things, even beyond sports."
+   }
+  ],
+  "context_clip": "d4c4ee362e0e.opus",
+  "target_clip": "c8237660c825.opus",
+  "target_text": "But I guess you would say it's divination.",
+  "target_speaker": "A",
+  "options": [
+   "Thinking aloud",
+   "Announcing excitedly",
+   "Asking for confirmation",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_066",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "I know. There's like, I think."
+   },
+   {
+    "speaker": "A",
+    "text": "I just uh can't, I don't see that level of excellence in present generation, that level of commitment."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, it's like God, it's like God and then maybe Michael Jackson. And then there's like all these other artists right now. And they just like suck, you know?"
+   },
+   {
+    "speaker": "A",
+    "text": "I know."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, Michael, I love him. I-I don't know. I wish he was alive. I don't know why he died."
+   },
+   {
+    "speaker": "B",
+    "text": "I know. I know. We're always playing him."
+   },
+   {
+    "speaker": "A",
+    "text": "He had so much of heart in him, he went away too soon actually."
+   },
+   {
+    "speaker": "B",
+    "text": "[lip smack] Okay, what's your favorite uh song?"
+   },
+   {
+    "speaker": "A",
+    "text": "Closet."
+   },
+   {
+    "speaker": "B",
+    "text": "[chuckles] In the closet? [laughs]"
+   },
+   {
+    "speaker": "A",
+    "text": "Please."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, I wish I wish I was uh Cindy Grafford, you know."
+   },
+   {
+    "speaker": "A",
+    "text": "[laughs] And"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh sorry, sorry Naomi Campbell. I'm sorry, I'm sorry."
+   },
+   {
+    "speaker": "A",
+    "text": "Eh- an- now she's brilliant, brilliant in every way. Oh yeah."
+   }
+  ],
+  "context_clip": "87a2864b4755.opus",
+  "target_clip": "5c7936794b99.opus",
+  "target_text": "I would get crazy if I were with uh Michael, you know.",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Joking around",
+   "Stating matter-of-factly",
+   "Scared, alarmed"
+  ]
+ },
+ {
+  "trial_id": "cv2_067",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Like, have you ever, like, been abroad somewhere?"
+   },
+   {
+    "speaker": "A",
+    "text": "I, to be honest, I have never been abroad."
+   },
+   {
+    "speaker": "A",
+    "text": "I would love to go. I'm trying to go somewhere next year."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Not going to lie to you."
+   },
+   {
+    "speaker": "A",
+    "text": "What about you?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, actually, like, I've been abroad compared to most Americans because I've been in Japan,"
+   },
+   {
+    "speaker": "A",
+    "text": "Mmm."
+   },
+   {
+    "speaker": "B",
+    "text": "Malaysia, China, Singapore, and I've lived in Korea for nine years, and recently I came back from there."
+   },
+   {
+    "speaker": "B",
+    "text": "And I'm going to go back in a few weeks."
+   },
+   {
+    "speaker": "A",
+    "text": "Wow."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Not you listening to the one place that I actually do want to go to next year."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, not actually. I'm going to next year because I can't, okay?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I can't do this no more."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I don't want to be like every other person and be like, oh, I've never been out of the States before."
+   },
+   {
+    "speaker": "A",
+    "text": "No, no."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "7609643c0b28.opus",
+  "target_clip": "9f56207c65c2.opus",
+  "target_text": "I need to get out of here.",
+  "target_speaker": "A",
+  "options": [
+   "Scared, alarmed",
+   "Pleading, begging",
+   "Complaining, exasperated",
+   "Stating matter-of-factly"
+  ]
+ },
+ {
+  "trial_id": "cv2_068",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Hello, hello, hello."
+   },
+   {
+    "speaker": "A",
+    "text": "Hello, hello, hello to you too."
+   },
+   {
+    "speaker": "A",
+    "text": "How are you this evening?"
+   },
+   {
+    "speaker": "B",
+    "text": "Good."
+   },
+   {
+    "speaker": "B",
+    "text": "How are you?"
+   },
+   {
+    "speaker": "A",
+    "text": "I'm doing great, doing good."
+   },
+   {
+    "speaker": "A",
+    "text": "uhm"
+   },
+   {
+    "speaker": "A",
+    "text": "Just had a couple good conversations, so we'll keep it rolling here."
+   },
+   {
+    "speaker": "B",
+    "text": "Hopefully, hopefully, hopefully."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "But I led the last two. So maybe you can, you know, maybe you can give me some ideas of what to talk about here."
+   },
+   {
+    "speaker": "B",
+    "text": "Hmm"
+   },
+   {
+    "speaker": "B",
+    "text": "What would you say are some things you like to partake in?"
+   },
+   {
+    "speaker": "B",
+    "text": "Like, you like making music or reading books or watching movies?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I love all of those things."
+   },
+   {
+    "speaker": "A",
+    "text": "So, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Top five of this."
+   },
+   {
+    "speaker": "A",
+    "text": "What would..."
+   },
+   {
+    "speaker": "A",
+    "text": "Top five movies?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "uhm"
+   },
+   {
+    "speaker": "A",
+    "text": "Well, I won't do all time. I'll do..."
+   },
+   {
+    "speaker": "A",
+    "text": "How about I rank the top five movies of this year?"
+   }
+  ],
+  "context_clip": "8a2ff40382fb.opus",
+  "target_clip": "4c571a94dbcd.opus",
+  "target_text": "Okay, like the Oscar movies.",
+  "target_speaker": "A",
+  "options": [
+   "Sarcastic",
+   "Asking for confirmation",
+   "Suddenly realising",
+   "Thinking aloud"
+  ]
+ },
+ {
+  "trial_id": "cv2_069",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "And it's probably made out of like toxic plastic that was made in China."
+   },
+   {
+    "speaker": "A",
+    "text": "And it's probably like a sharp edges and your toddler has bleeding fingers after playing."
+   },
+   {
+    "speaker": "B",
+    "text": "Yep."
+   },
+   {
+    "speaker": "B",
+    "text": "Yep."
+   },
+   {
+    "speaker": "A",
+    "text": "You're like, oh, that's all bad."
+   },
+   {
+    "speaker": "B",
+    "text": "yep"
+   },
+   {
+    "speaker": "A",
+    "text": "I should have paid more and got the real thing."
+   },
+   {
+    "speaker": "B",
+    "text": "Yep."
+   },
+   {
+    "speaker": "B",
+    "text": "And then with the 3D printers being out, you can just make your own Lego bricks."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, my God."
+   },
+   {
+    "speaker": "B",
+    "text": "So there would be..."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, but would that be..."
+   },
+   {
+    "speaker": "A",
+    "text": "Go ahead."
+   },
+   {
+    "speaker": "B",
+    "text": "Well, I was going to say, then there's almost no purpose for it anymore."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "then couse But a 3D printer is expensive. so"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "But so are Legos now."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "like a cheap"
+   },
+   {
+    "speaker": "B",
+    "text": "The cheapest Lego set usually goes for $30 to $40."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "so"
+   },
+   {
+    "speaker": "B",
+    "text": "And the most expensive one can reach to almost $1,000, which is insane. Like the Titanic Lego set."
+   }
+  ],
+  "context_clip": "b120fa2391cd.opus",
+  "target_clip": "7c6a5b3b3972.opus",
+  "target_text": "Yes, I saw that.",
+  "target_speaker": "A",
+  "options": [
+   "Agreeing enthusiastically",
+   "Acknowledging, just following along",
+   "Defensive, justifying oneself",
+   "Brushing it off, dismissive"
+  ]
+ },
+ {
+  "trial_id": "cv2_070",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Hello."
+   },
+   {
+    "speaker": "B",
+    "text": "Hi, how are you?"
+   },
+   {
+    "speaker": "A",
+    "text": "I'm good. How are you?"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm doing well, thank you."
+   },
+   {
+    "speaker": "A",
+    "text": "Can you hear me okay?"
+   },
+   {
+    "speaker": "B",
+    "text": "I can. Can you hear me?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Great."
+   },
+   {
+    "speaker": "B",
+    "text": "I'm ready when you are."
+   },
+   {
+    "speaker": "A",
+    "text": "I'm trying to click it."
+   },
+   {
+    "speaker": "A",
+    "text": "I'm sorry."
+   },
+   {
+    "speaker": "A",
+    "text": "I'm not very savvy with this stuff sometimes."
+   },
+   {
+    "speaker": "B",
+    "text": "You're all right."
+   },
+   {
+    "speaker": "A",
+    "text": "It says, talk freely about shopping habits."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, fun."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, well, my shopping habits are..."
+   },
+   {
+    "speaker": "A",
+    "text": "What have you bought lately?"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, gosh."
+   },
+   {
+    "speaker": "A",
+    "text": "What was your recent purchase?"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, my gosh."
+   },
+   {
+    "speaker": "B",
+    "text": "Groceries."
+   },
+   {
+    "speaker": "B",
+    "text": "We have Walmart Plus. And so it was groceries for sure."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, that's probably the last thing I bought was groceries."
+   },
+   {
+    "speaker": "B",
+    "text": "But I'm going to."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "a63715e6a6df.opus",
+  "target_clip": "e98e52360f40.opus",
+  "target_text": "I think everybody's buying groceries.",
+  "target_speaker": "A",
+  "options": [
+   "Hesitant, unsure",
+   "Joking around",
+   "Stating matter-of-factly",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_071",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "I feel like it's like um, coffee and tea, it's like those two types of people. Either they're super into like the tea, which is like the pu-erh, the the the tea cakes, I think, what are they, like those tea cakes?"
+   },
+   {
+    "speaker": "A",
+    "text": "Mhm."
+   },
+   {
+    "speaker": "A",
+    "text": "the tea cakes?"
+   },
+   {
+    "speaker": "B",
+    "text": "Have you ever had those?"
+   },
+   {
+    "speaker": "A",
+    "text": "No, I've never had a tea cake before, but I think I know what you're talking about."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, it's like"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, it's like a brick of tea."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah. Yeah, it's wild. I mean uh there are some great tea places out there, but I've never tried the tea cake."
+   },
+   {
+    "speaker": "B",
+    "text": "I only saw it on Instagram for this this guy that was always posting about tea. His name is like"
+   },
+   {
+    "speaker": "B",
+    "text": "um Jesse's Teahouse or something like that. I actually ran into him, cuz he's like kind of he has a decent following on Instagram and he just like does a lot of tea stuff,"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah?"
+   },
+   {
+    "speaker": "B",
+    "text": "and I ran into him at like Danbo one time, and I was like, \"Oh my gosh, you're Jesse's\""
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, funny."
+   },
+   {
+    "speaker": "A",
+    "text": "And you recognized him, obviously."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, that's so cool."
+   },
+   {
+    "speaker": "A",
+    "text": "tea celebrity"
+   }
+  ],
+  "context_clip": "aa48ea79f381.opus",
+  "target_clip": "37167dec1bef.opus",
+  "target_text": "There you go, yeah, spill the tea.",
+  "target_speaker": "A",
+  "options": [
+   "Sarcastic",
+   "Demanding, ordering",
+   "Joking around",
+   "Pleading, begging"
+  ]
+ },
+ {
+  "trial_id": "cv2_072",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "In tennis, it's got that, you know, probably like a British system that started it or something like that. So maybe that's what's keeping the brain alive because you got to score so weirdly in your brain."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, and you're always like, wait, who got what? It's 30 love?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, like what?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yep."
+   },
+   {
+    "speaker": "A",
+    "text": "That's right. That's right. So, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "So, wow."
+   },
+   {
+    "speaker": "A",
+    "text": "Did they mention any other sports that were good for the brain or that was just a study on tennis?"
+   },
+   {
+    "speaker": "B",
+    "text": "Uh,"
+   },
+   {
+    "speaker": "B",
+    "text": "It was just for tennis. I'm sure there's a lot of them. I just know like, I guess like the sports you play into old age is just can only be good for you, right?"
+   },
+   {
+    "speaker": "A",
+    "text": "Uh-huh."
+   },
+   {
+    "speaker": "A",
+    "text": "I think so. I think so. And I think also there's a socialization aspect with tennis."
+   },
+   {
+    "speaker": "A",
+    "text": "Because, you know, I think like sports, let's just say running, it's a good aerobic exercise."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "But on the other hand, like there's no socialization. I think you need that constant dynamic interaction also for brain health."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "33f29b83d27b.opus",
+  "target_clip": "0962571391ca.opus",
+  "target_text": "So, well, yes, yes. Thank you. You too.",
+  "target_speaker": "A",
+  "options": [
+   "Brushing it off, dismissive",
+   "Agreeing reluctantly",
+   "Sarcastic",
+   "Thanking warmly"
+  ]
+ },
+ {
+  "trial_id": "cv2_073",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Oh, Scott's ex?"
+   },
+   {
+    "speaker": "A",
+    "text": "No."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, if you could say that. I mean, I don't think it was an ex, like situationship seems better, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, yeah, okay."
+   },
+   {
+    "speaker": "B",
+    "text": "But yeah, it was like her friend group and Scott,"
+   },
+   {
+    "speaker": "B",
+    "text": "Matt and Sarah,"
+   },
+   {
+    "speaker": "B",
+    "text": "and then Mark and Jessica as well were there, and then sometimes Eric, and then sometimes like uh me and like Henry and Cedric, we would sub as well."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, so it wasn't a- oh yeah, and Peter Moiseienko and Michael and Angela."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, nice, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, yeah, so it was quite a few people, but"
+   },
+   {
+    "speaker": "B",
+    "text": "like again, like that whole team, like the skill sets kind of all over the place, so you're just kind of, you know, figuring out like"
+   },
+   {
+    "speaker": "B",
+    "text": "what works best, right?"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. I will think about it."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, I mean, I think you'll be fine."
+   },
+   {
+    "speaker": "B",
+    "text": "Honestly, you'll be okay. Um, I think Eunice will thrive because she's naturally athletic, and I think, you know, she'll get the game sense like really quickly."
+   }
+  ],
+  "context_clip": "16b44f7848c4.opus",
+  "target_clip": "591b3644acd5.opus",
+  "target_text": "Yeah, although when I was practicing with her, her throwing skills are worse than mine.",
+  "target_speaker": "A",
+  "options": [
+   "Joking around",
+   "Stating matter-of-factly",
+   "Complaining, exasperated",
+   "Hesitant, unsure"
+  ]
+ },
+ {
+  "trial_id": "cv2_074",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Sure."
+   },
+   {
+    "speaker": "A",
+    "text": "Sure."
+   },
+   {
+    "speaker": "B",
+    "text": "So you're my second person that I have talked to on this. And the first person I talked to asked me for my personal information."
+   },
+   {
+    "speaker": "A",
+    "text": "hhmm"
+   },
+   {
+    "speaker": "B",
+    "text": "How long have you..."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, don't do that."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay, yeah, I didn't give it to him, obviously, but..."
+   },
+   {
+    "speaker": "B",
+    "text": "Weird, right?"
+   },
+   {
+    "speaker": "B",
+    "text": "Like this."
+   },
+   {
+    "speaker": "A",
+    "text": "That is weird."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. All right. Because I'm just like, I don't know. I don't want to like make people mad."
+   },
+   {
+    "speaker": "B",
+    "text": "But I'm like, I don't feel comfortable doing that."
+   },
+   {
+    "speaker": "A",
+    "text": "What did he ask?"
+   },
+   {
+    "speaker": "B",
+    "text": "He messaged me."
+   },
+   {
+    "speaker": "B",
+    "text": "So I was like, ah."
+   },
+   {
+    "speaker": "A",
+    "text": "hhmmm"
+   },
+   {
+    "speaker": "B",
+    "text": "All right."
+   },
+   {
+    "speaker": "B",
+    "text": "Is this your first night or you said that you had done this a couple times?"
+   },
+   {
+    "speaker": "A",
+    "text": "hhmm"
+   },
+   {
+    "speaker": "A",
+    "text": "It's my first night."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, you're both there."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, you're technically my fourth call."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "But two of them didn't count because I couldn't understand."
+   },
+   {
+    "speaker": "B",
+    "text": "And so what happens? Do you know, like, if we ended the call, like, now with, like, less, like, there's a minute left. But, like, if you did, like, what, do you get in trouble? Do you get penalized for that?"
+   },
+   {
+    "speaker": "A",
+    "text": "yeah"
+   }
+  ],
+  "context_clip": "70f1e87b1a9b.opus",
+  "target_clip": "32f86011dfe5.opus",
+  "target_text": "I don't think so.",
+  "target_speaker": "A",
+  "options": [
+   "Stating matter-of-factly",
+   "Hesitant, unsure",
+   "Sarcastic",
+   "Disagreeing firmly"
+  ]
+ },
+ {
+  "trial_id": "cv2_075",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Oh, in-"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, yeah. I'm like, \"And where is this heading?\""
+   },
+   {
+    "speaker": "A",
+    "text": "Aw."
+   },
+   {
+    "speaker": "A",
+    "text": "Love it."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Sorry. I have to say, I've love that you like hailed the taxicab down and didn't actually call it. That's a good I'm like feel like no one hails taxicabs anymore, so, I love it."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "a4cd07eca850.opus",
+  "target_clip": "f482d577864f.opus",
+  "target_text": "\"I'm doing it!\"",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Reluctantly giving in",
+   "Joking around",
+   "Defensive, justifying oneself"
+  ]
+ },
+ {
+  "trial_id": "cv2_076",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "And she was like, well, just leave her home. And I was like, I can't leave her here when you're inviting your dad and my mom to the wedding. Who's going to watch my kid?"
+   },
+   {
+    "speaker": "B",
+    "text": "Fucking..."
+   },
+   {
+    "speaker": "A",
+    "text": "And I'm not leaving my two-year-old anyway. Like, that's not going to happen."
+   },
+   {
+    "speaker": "B",
+    "text": "So it's like an adult-only wedding."
+   },
+   {
+    "speaker": "B",
+    "text": "So it's like an adult-only wedding. I mean, that's kind of weird."
+   },
+   {
+    "speaker": "A",
+    "text": "And it's really weird because she has a kid."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean, it's kind of like a 55-plus trailer park or something like that in Arizona."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean, it's kind of like a 55-plus trailer park or something like that in Arizona."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean, it's kind of like a 55-plus trailer park or something like that in Arizona."
+   },
+   {
+    "speaker": "A",
+    "text": "It's ridiculous. Because she has a kid. She has younger siblings that live up there. Because her mom lives up there."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, God."
+   },
+   {
+    "speaker": "A",
+    "text": "And her siblings, I think the youngest one will be like nine at the time."
+   },
+   {
+    "speaker": "B",
+    "text": "And even they weren't invited to the wedding, right?"
+   },
+   {
+    "speaker": "A",
+    "text": "And then she's..."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, no, that's the bad part, is that she said no kids except for those siblings and her son."
+   }
+  ],
+  "context_clip": "89c9d2e30e6a.opus",
+  "target_clip": "455cd240c5e3.opus",
+  "target_text": "But my kid can't come.",
+  "target_speaker": "A",
+  "options": [
+   "Suddenly realising",
+   "Asking for confirmation",
+   "Objecting politely",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_077",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yeah. And also sometimes you're inspired all of a sudden. So you really just like, okay, I got an idea brewing, so I got to go with it, right?"
+   },
+   {
+    "speaker": "B",
+    "text": "100%. Yeah. So when you've got a family and, you know, you don't want to isolate from them all the time, you know."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "No, then you would be not a good parent, right?"
+   },
+   {
+    "speaker": "B",
+    "text": "Exactly."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, yes. Because if anything, you need to be around them to make sure they are, you know, doing what they're supposed to be doing."
+   },
+   {
+    "speaker": "B",
+    "text": "You get it."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah. And especially considering it's not my career. It's just something that I enjoy doing. So I'm not making any money here. I'm just isolating myself from my family because I want to at that point."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, yes."
+   },
+   {
+    "speaker": "A",
+    "text": "Uh-huh."
+   }
+  ],
+  "context_clip": "6cc0811044b6.opus",
+  "target_clip": "acf89deb5ecf.opus",
+  "target_text": "Maybe that's a good thing.",
+  "target_speaker": "A",
+  "options": [
+   "Joking around",
+   "Thinking aloud",
+   "Reassuring, comforting",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_078",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "I mean, like, I don't hate her, but like, I,"
+   },
+   {
+    "speaker": "B",
+    "text": "Eh no, I-I don't use the word hate, but I would say, I don't like her style. Maybe she is white. That's why she is getting so much of coverage, I would say."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Put it point blank. Because if it was Michael, why he could not get that."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, well, it's 'cause of the, the, the"
+   },
+   {
+    "speaker": "B",
+    "text": "All his, he is all all of his songs are hits. Why he could not, He should be even more than next to God, actually, you know."
+   },
+   {
+    "speaker": "A",
+    "text": "Angel."
+   },
+   {
+    "speaker": "A",
+    "text": "[chuckles] I know."
+   },
+   {
+    "speaker": "B",
+    "text": "He should, there is no award. Even the award feels a bit uh"
+   },
+   {
+    "speaker": "B",
+    "text": "[tongue clicks] You know?"
+   },
+   {
+    "speaker": "B",
+    "text": "Ah award is nothing for him, you know. His excellence and his work is speaks for itself."
+   },
+   {
+    "speaker": "A",
+    "text": "[lip smack] Oh, at least we have good music taste, you know."
+   },
+   {
+    "speaker": "A",
+    "text": "That's true. It's still relevant today."
+   }
+  ],
+  "context_clip": "c07612535757.opus",
+  "target_clip": "a6d6a8b4c1d5.opus",
+  "target_text": "It's still relevant. It's crazy.",
+  "target_speaker": "A",
+  "options": [
+   "Insisting emphatically",
+   "Thinking aloud",
+   "Complaining, exasperated",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_079",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "would post my friend's picture on, I think Facebook love market or whatever it is."
+   },
+   {
+    "speaker": "B",
+    "text": "And all these dating apps to say, Hey, call me, you know, I want to do these, you know,"
+   },
+   {
+    "speaker": "B",
+    "text": "Uh,"
+   },
+   {
+    "speaker": "B",
+    "text": "mm"
+   },
+   {
+    "speaker": "B",
+    "text": "bad things with you and everything. And the judge said this, we can't take this because I can't prove it's this girl, even though it was obviously her, but the, but she got her driving by our house on the ring camera and it was like a dead end."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, yes."
+   },
+   {
+    "speaker": "A",
+    "text": "uh"
+   },
+   {
+    "speaker": "B",
+    "text": "So, I mean, nobody had any business back there, but that's the only reason that she got her order of protection."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh my gosh."
+   },
+   {
+    "speaker": "B",
+    "text": "So everything that was done online, didn't matter. Threw it out."
+   },
+   {
+    "speaker": "A",
+    "text": "So what do you think is going on with the Nancy Guthrie thing, considering the ring camera stuff?"
+   },
+   {
+    "speaker": "B",
+    "text": "You know what? Of course. Okay. I believe everything I see on the news. I think it's all real."
+   }
+  ],
+  "context_clip": "8f19c442e811.opus",
+  "target_clip": "30481907832a.opus",
+  "target_text": "Yeah, is that so?",
+  "target_speaker": "A",
+  "options": [
+   "Asking for confirmation",
+   "Surprised, astonished",
+   "Teasing playfully",
+   "Acknowledging, just following along"
+  ]
+ },
+ {
+  "trial_id": "cv2_080",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "I just looked fat, bro."
+   },
+   {
+    "speaker": "A",
+    "text": "No."
+   },
+   {
+    "speaker": "A",
+    "text": "I think it looks fine. I think you look great."
+   },
+   {
+    "speaker": "B",
+    "text": "No, I don't. I'm 160 sub. I got to bump those numbers up. Bump those numbers down."
+   },
+   {
+    "speaker": "A",
+    "text": "I thought"
+   },
+   {
+    "speaker": "A",
+    "text": "I thought you wanted to like gain more."
+   },
+   {
+    "speaker": "B",
+    "text": "Cut those numbers down."
+   },
+   {
+    "speaker": "B",
+    "text": "No."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean like okay, here's I'm at like a crossroads because"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm try if I'm trying to get to 225,"
+   },
+   {
+    "speaker": "B",
+    "text": "like I have to eat more, right? Like it's a calorie caloric surplus,"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, yeah, yeah, you told me."
+   },
+   {
+    "speaker": "B",
+    "text": "right? And like I'm on the road to that, but"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm like"
+   },
+   {
+    "speaker": "B",
+    "text": "losing, you know, like the physique. Like it's it's not it's not aesthetic is what it is."
+   },
+   {
+    "speaker": "A",
+    "text": "like you need more defined abs and stuff."
+   },
+   {
+    "speaker": "B",
+    "text": "Like,"
+   },
+   {
+    "speaker": "B",
+    "text": "I don't mind like looking a little puffy, but like I I don't want to, you know, like"
+   },
+   {
+    "speaker": "B",
+    "text": "like my physique right now looks like I go to the gym, but I also look like I don't say no to a cookie. Like"
+   }
+  ],
+  "context_clip": "28ebd01cfc72.opus",
+  "target_clip": "3bb978c5a349.opus",
+  "target_text": "Yeah, yeah, that's the perfect physique.",
+  "target_speaker": "A",
+  "options": [
+   "Brushing it off, dismissive",
+   "Sarcastic",
+   "Agreeing reluctantly",
+   "Agreeing enthusiastically"
+  ]
+ },
+ {
+  "trial_id": "cv2_081",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "boyfriends playing Clash Royale."
+   },
+   {
+    "speaker": "B",
+    "text": "So I kind of hopped on it, too, and, yeah, yeah, yeah. Now- Now it's a whole thing now."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh."
+   },
+   {
+    "speaker": "B",
+    "text": "But also because they, like, added in a bunch of new stuff, right?"
+   },
+   {
+    "speaker": "A",
+    "text": "I don't know why you keep rage-baiting me."
+   },
+   {
+    "speaker": "B",
+    "text": "You rage beat me. What happened last- What happened a few days ago, huh?"
+   },
+   {
+    "speaker": "A",
+    "text": "What?"
+   },
+   {
+    "speaker": "A",
+    "text": "What do you mean a few days ago?"
+   },
+   {
+    "speaker": "B",
+    "text": "You beat me, like, what? It's a- The score is 100 to three, the third time you beat me, and you're, like, already, like, sending me, like, Clash Royale GIFs."
+   },
+   {
+    "speaker": "A",
+    "text": "Hey, man."
+   },
+   {
+    "speaker": "B",
+    "text": "No, no, no."
+   },
+   {
+    "speaker": "B",
+    "text": "It is what it is. It's fine. I'm keeping a tally of us."
+   },
+   {
+    "speaker": "A",
+    "text": "You know what? I'm chill. I'm chill. I'm just going to keep training, you know, and then I'll keep beating you, and it'll be great."
+   },
+   {
+    "speaker": "B",
+    "text": "You're never going to beat me. Oh, I know the tech now."
+   },
+   {
+    "speaker": "A",
+    "text": "It already happened like three times."
+   },
+   {
+    "speaker": "B",
+    "text": "I know the tech. I know the tech. I can win 1,000%."
+   }
+  ],
+  "context_clip": "b0cfcbf908ca.opus",
+  "target_clip": "9e00c5f20904.opus",
+  "target_text": "You analyze my gameplay.",
+  "target_speaker": "A",
+  "options": [
+   "Teasing playfully",
+   "Demanding, ordering",
+   "Asking in disbelief",
+   "Stating matter-of-factly"
+  ]
+ },
+ {
+  "trial_id": "cv2_082",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Maybe this is why I went down to $2 because I heard."
+   },
+   {
+    "speaker": "A",
+    "text": "It's possible. Let's see. I mean, I'd give you five."
+   },
+   {
+    "speaker": "A",
+    "text": "I don't know."
+   },
+   {
+    "speaker": "A",
+    "text": "But sometimes when she knew or something,"
+   },
+   {
+    "speaker": "B",
+    "text": "I don't, I really didn't ask her, but like my thing was the two people that gave me a bad review, I gave them a great review."
+   },
+   {
+    "speaker": "B",
+    "text": "That's the only thing I hate about."
+   },
+   {
+    "speaker": "A",
+    "text": "Wait, it tells you that, like, it tells you who gave you a bad review?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, it's got their name in it literally because I don't have a five out of five right now."
+   },
+   {
+    "speaker": "B",
+    "text": "My audio is a 4.8 out of five because of them and my engagement."
+   },
+   {
+    "speaker": "A",
+    "text": "Let me see something. How do I do that?"
+   },
+   {
+    "speaker": "A",
+    "text": "Do I have to leave here?"
+   },
+   {
+    "speaker": "B",
+    "text": "No."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay, let me just pull up a new tab, actually."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, pull up a new tab and go on the side where it says reviews and it has like your ratings."
+   }
+  ],
+  "context_clip": "54969df823fc.opus",
+  "target_clip": "1973994d8d2f.opus",
+  "target_text": "Okay, reviews. I am, what? My audio is a 4.6 out of 5. Okay.",
+  "target_speaker": "A",
+  "options": [
+   "Brushing it off, dismissive",
+   "Surprised, astonished",
+   "Announcing excitedly",
+   "Venting angrily"
+  ]
+ },
+ {
+  "trial_id": "cv2_083",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "So it's mainly just about practicing and luck sometimes."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Sometimes you catch a spatula, sometimes it hits someone in the face."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, you know what?"
+   },
+   {
+    "speaker": "A",
+    "text": "It is what it is sometimes."
+   },
+   {
+    "speaker": "B",
+    "text": "Mhm, exactly."
+   },
+   {
+    "speaker": "A",
+    "text": "I feel like that would be really cool to learn, though. I'm kind of interested in that now."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, I think most of them learn their tricks online, a lot of them make jokes about learning them from TikTok and they lie all the time so I can never tell if they're"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh."
+   },
+   {
+    "speaker": "B",
+    "text": "being honest or not."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Um"
+   },
+   {
+    "speaker": "B",
+    "text": "but I mean most of them get trained up in, I want to say, like a, two months, maybe three."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, wow."
+   },
+   {
+    "speaker": "B",
+    "text": "So you could probably just learn tricks by trying them at home."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. I might do that then."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, give it a shot. You'll learn some uh flips and tricks with some spatulas and I'll go learn how to boulder, and uh"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "eff8788f5fd3.opus",
+  "target_clip": "beb9ea980930.opus",
+  "target_text": "And then we'll, like, trade.",
+  "target_speaker": "A",
+  "options": [
+   "Asking in disbelief",
+   "Proposing enthusiastically",
+   "Joking around",
+   "Stating matter-of-factly"
+  ]
+ },
+ {
+  "trial_id": "cv2_084",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "She was just very..."
+   },
+   {
+    "speaker": "A",
+    "text": "Kind of traditional and strict in that way."
+   },
+   {
+    "speaker": "B",
+    "text": "hmmm"
+   },
+   {
+    "speaker": "A",
+    "text": "Like show, you know, thanks to people."
+   },
+   {
+    "speaker": "A",
+    "text": "And if somebody bought you a gift, you know, you know how, I don't know if you ever experienced it, but with kids and presents wrapped up, they're just tearing into it."
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, yes, it's crazy."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, my mom wouldn't allow it."
+   },
+   {
+    "speaker": "B",
+    "text": "Yes."
+   },
+   {
+    "speaker": "A",
+    "text": "Uh-uh."
+   },
+   {
+    "speaker": "B",
+    "text": "So you would have to go very slow. So what, was it, would everyone stare at you in a circle and they handed you like one gift at a time?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh."
+   },
+   {
+    "speaker": "B",
+    "text": "And then were you ever disappointed with something?"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, that's a good question."
+   },
+   {
+    "speaker": "A",
+    "text": "Because my mother would say before anything went on, if you don't like a gift, don't let them know. Just say thank you."
+   }
+  ],
+  "context_clip": "0819792c4272.opus",
+  "target_clip": "6217ba0a1c59.opus",
+  "target_text": "Because, you know, as a child, you're like, where's my next one?",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Explaining patiently",
+   "Defensive, justifying oneself",
+   "Mocking, imitating someone"
+  ]
+ },
+ {
+  "trial_id": "cv2_085",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yeah, I haven't cycled through too many. I mean,"
+   },
+   {
+    "speaker": "A",
+    "text": "I remember email so it all started with email that was like"
+   },
+   {
+    "speaker": "B",
+    "text": "Email?"
+   },
+   {
+    "speaker": "A",
+    "text": "when I was 20 that came Email came around, just like we're talking the the dawn of the internet. So, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, my gosh."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, my god."
+   },
+   {
+    "speaker": "B",
+    "text": "So you had like the big"
+   },
+   {
+    "speaker": "B",
+    "text": "big box"
+   },
+   {
+    "speaker": "B",
+    "text": "in the room with the big"
+   },
+   {
+    "speaker": "B",
+    "text": "computer."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I can't even remember the physical set up, but definitely everything was bigger back then, you know,"
+   },
+   {
+    "speaker": "A",
+    "text": "um fo- Yeah, everything. So,"
+   },
+   {
+    "speaker": "A",
+    "text": "um"
+   },
+   {
+    "speaker": "A",
+    "text": "yeah, uh but social media I I think the first social media I had was Facebook and that's honestly, that's still the main one I use. I just have Facebook sin- which I've had since 2007 and"
+   },
+   {
+    "speaker": "B",
+    "text": "Mhm."
+   },
+   {
+    "speaker": "B",
+    "text": "Facebook, okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I have Instagram, and that's I think that's it."
+   },
+   {
+    "speaker": "B",
+    "text": "And Instagram. That's it?"
+   },
+   {
+    "speaker": "A",
+    "text": "That's it, really. Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "What? We don't have Snapchat, Twitter?"
+   }
+  ],
+  "context_clip": "917bc391aa7c.opus",
+  "target_clip": "b1cd96b2ca80.opus",
+  "target_text": "Oh, hell no.",
+  "target_speaker": "A",
+  "options": [
+   "Brushing it off, dismissive",
+   "Grossed out, protesting",
+   "Scared, alarmed",
+   "Venting angrily"
+  ]
+ },
+ {
+  "trial_id": "cv2_086",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Yeah, let's do it."
+   },
+   {
+    "speaker": "A",
+    "text": "Right."
+   },
+   {
+    "speaker": "B",
+    "text": "All right, man. So tell me, is it better to be punctual or flexible? What do you think?"
+   },
+   {
+    "speaker": "A",
+    "text": "I think, generally speaking, a good mix of both is good."
+   }
+  ],
+  "context_clip": "3d638a29ff22.opus",
+  "target_clip": "bfe38d6bd35b.opus",
+  "target_text": "But overall, I think people should be flexible.",
+  "target_speaker": "A",
+  "options": [
+   "Insisting emphatically",
+   "Thinking aloud",
+   "Defensive, justifying oneself",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_087",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "So that was something that I needed to do like last year, you know, getting started."
+   },
+   {
+    "speaker": "B",
+    "text": "Uh-hmm"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "But I did not. So I actually finished today, yesterday and today."
+   },
+   {
+    "speaker": "B",
+    "text": "That's good."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, and I actually, you know how you want to clean up the clutter, if you, you know, that organized clutter, it's like, oh, I'm going to do this."
+   },
+   {
+    "speaker": "B",
+    "text": "Uh-hmm"
+   },
+   {
+    "speaker": "A",
+    "text": "I need to do this."
+   },
+   {
+    "speaker": "A",
+    "text": "So finally, I actually..."
+   },
+   {
+    "speaker": "B",
+    "text": "Yes."
+   },
+   {
+    "speaker": "A",
+    "text": "Which rolls into the next question."
+   },
+   {
+    "speaker": "A",
+    "text": "Is there anything you're procrastinating on or not excited about?"
+   },
+   {
+    "speaker": "A",
+    "text": "And yeah, that junk drawer was one of those things."
+   },
+   {
+    "speaker": "B",
+    "text": "Audrey."
+   },
+   {
+    "speaker": "B",
+    "text": "Uh-hmm"
+   },
+   {
+    "speaker": "B",
+    "text": "Uhm"
+   },
+   {
+    "speaker": "B",
+    "text": "I don't even want to open my junk drawer."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, my gosh."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, you don't have time for that right now."
+   }
+  ],
+  "context_clip": "5d26494be213.opus",
+  "target_clip": "70d9332f72d2.opus",
+  "target_text": "You have an exciting time in your life.",
+  "target_speaker": "A",
+  "options": [
+   "Asking for confirmation",
+   "Surprised, astonished",
+   "Reassuring, comforting",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_088",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Oh, cool."
+   },
+   {
+    "speaker": "A",
+    "text": "What is your degree in?"
+   },
+   {
+    "speaker": "B",
+    "text": "psychology"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, awesome."
+   },
+   {
+    "speaker": "B",
+    "text": "Yes."
+   },
+   {
+    "speaker": "B",
+    "text": "Uhmm"
+   },
+   {
+    "speaker": "B",
+    "text": "But..."
+   },
+   {
+    "speaker": "B",
+    "text": "Trying to..."
+   },
+   {
+    "speaker": "B",
+    "text": "Uhmm"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm a new mom, so there's a lot of new stuff."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh my gosh."
+   },
+   {
+    "speaker": "A",
+    "text": "Congratulations. Congratulations."
+   },
+   {
+    "speaker": "B",
+    "text": "Mmm"
+   },
+   {
+    "speaker": "A",
+    "text": "That is, I mean, it's exciting. It's overwhelming."
+   },
+   {
+    "speaker": "A",
+    "text": "And you're in school too."
+   },
+   {
+    "speaker": "A",
+    "text": "So yeah, been there, done that. Got a t-shirt, hat, coat, scarf."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "So yeah, I get it."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, for sure."
+   },
+   {
+    "speaker": "A",
+    "text": "Well, congratulations."
+   },
+   {
+    "speaker": "B",
+    "text": "She turned."
+   },
+   {
+    "speaker": "B",
+    "text": "Thank you."
+   },
+   {
+    "speaker": "B",
+    "text": "She's"
+   },
+   {
+    "speaker": "B",
+    "text": "She's going to be two months on the 19th."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh my goodness, she's so brand new."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "03cc98efcbb1.opus",
+  "target_clip": "e4e22b7b0d2d.opus",
+  "target_text": "Oh my goodness.",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Sarcastic",
+   "Scared, alarmed",
+   "Praising, admiring"
+  ]
+ },
+ {
+  "trial_id": "cv2_089",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "So that video went viral."
+   },
+   {
+    "speaker": "B",
+    "text": "What did she have a problem with?"
+   },
+   {
+    "speaker": "A",
+    "text": "And then after that video went viral."
+   },
+   {
+    "speaker": "A",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "I'm sorry."
+   },
+   {
+    "speaker": "A",
+    "text": "No, like nobody was coming to pour her a drink and nobody was coming to serve her. They just had her sitting at that restaurant for a very long time."
+   },
+   {
+    "speaker": "B",
+    "text": "What did she have a problem with?"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, yeah, I know about that."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "And then like when she was talking to them, they're like, oh, well, we'll get to you when we can."
+   },
+   {
+    "speaker": "A",
+    "text": "But then there were all these other people that they were serving at the restaurant, but they weren't serving her."
+   },
+   {
+    "speaker": "A",
+    "text": "So then she recorded that video and it went viral. And guess what people did?"
+   },
+   {
+    "speaker": "A",
+    "text": "They started writing on Yelp, like horrible things about that restaurant, saying that that restaurant was racist, saying that that restaurant doesn't like women, like just writing all these different. And it was people who were writing it that had never even been to that restaurant ever."
+   },
+   {
+    "speaker": "B",
+    "text": "They're racist."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "a13e0636a73c.opus",
+  "target_clip": "a932a7992f7d.opus",
+  "target_text": "And they live in other states and other countries and stuff like that.",
+  "target_speaker": "A",
+  "options": [
+   "Telling a story",
+   "Asking in disbelief",
+   "Defensive, justifying oneself",
+   "Hesitant, unsure"
+  ]
+ },
+ {
+  "trial_id": "cv2_090",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Mhm."
+   },
+   {
+    "speaker": "B",
+    "text": "So we never really had dogs or cats or anything like that. So everyone's like, are you a dog or a cat person? I'm like, I just like animals other than, you know, bears that eat my garbage. But"
+   },
+   {
+    "speaker": "B",
+    "text": "um yeah, I I always think that animals are are are you an animal person?"
+   },
+   {
+    "speaker": "A",
+    "text": "I'm a very big animal person."
+   },
+   {
+    "speaker": "B",
+    "text": "Okay cool. Other than, you know, doing home surgeries on them, like what what's your preference if you were to have a a cat or a dog?"
+   },
+   {
+    "speaker": "A",
+    "text": "I think probably a dog,"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. Why is that?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Um, I think that I like the outdoor aspect that dogs bring,"
+   },
+   {
+    "speaker": "A",
+    "text": "like a, a dog encourages me to go outside, go for walks. It's like beneficial for mental health."
+   },
+   {
+    "speaker": "B",
+    "text": "True. Yep."
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "Um, I like that aspect and I also like that a dog is more, um,"
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "loyal to me. Maybe it's the fact that I just want an animal to love me."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "81291502bb12.opus",
+  "target_clip": "dc80b43df5a0.opus",
+  "target_text": "Yeah. I just need this.",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Joking around",
+   "Pleading, begging",
+   "Insisting emphatically"
+  ]
+ },
+ {
+  "trial_id": "cv2_091",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "B",
+    "text": "uh hm"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "But"
+   },
+   {
+    "speaker": "A",
+    "text": "Because that makes me, you know, when somebody does that, it makes me uncomfortable. It almost makes me feel self-conscious sometimes. Because I'm just sitting there and you're just texting away. And so I must be wasting your time just by being here. So, you know, and, you know, everybody may not feel that way. Maybe if two people that are really young and they're just sitting across from each other and they're just. Just Botoxing. Okay. That's good for you guys. It works. Yeah, it works for you too. But it doesn't work for me. But my opinion."
+   },
+   {
+    "speaker": "B",
+    "text": "yeah"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm 40 and I grew up before phones were really even a popular thing."
+   }
+  ],
+  "context_clip": "2c805e817ffb.opus",
+  "target_clip": "79adc39c0470.opus",
+  "target_text": "I know. Same.",
+  "target_speaker": "A",
+  "options": [
+   "Sympathising",
+   "Brushing it off, dismissive",
+   "Agreeing enthusiastically",
+   "Complaining, exasperated"
+  ]
+ },
+ {
+  "trial_id": "cv2_092",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yeah. And, uh, I I'm vegetarian,"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "so, but I do eat sushi, but only if it's farmed salmon."
+   },
+   {
+    "speaker": "B",
+    "text": "Do you know where to get that?"
+   },
+   {
+    "speaker": "A",
+    "text": "No, not farmed salmon, wild salmon. That's what I mean. I don't eat farm salmon. Let let me correct myself."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh"
+   },
+   {
+    "speaker": "B",
+    "text": "Uh, you know where to get it? Cuz I could definitely have some sushi."
+   },
+   {
+    "speaker": "A",
+    "text": "Hmm."
+   },
+   {
+    "speaker": "A",
+    "text": "Let's see. Britannia Sushi is pretty good."
+   },
+   {
+    "speaker": "A",
+    "text": "Whatever you do, don't ever order from Miyako Sushi. They have I didn't think sushi could be bad, but"
+   },
+   {
+    "speaker": "A",
+    "text": "they proved me wrong. But everywhere else, like um in my neighborhood, in Hastings-Sunrise, there is Tentatsu. Oh, Nanaimo Sushi's really good, too."
+   },
+   {
+    "speaker": "B",
+    "text": "Damn, okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Note to self."
+   },
+   {
+    "speaker": "B",
+    "text": "Do you like, um"
+   },
+   {
+    "speaker": "B",
+    "text": "My sister has this recipe for this really nice cilantro pasta?"
+   }
+  ],
+  "context_clip": "4eae1d33e456.opus",
+  "target_clip": "ec5b1219ed76.opus",
+  "target_text": "Oh, I make cilantro pesto.",
+  "target_speaker": "A",
+  "options": [
+   "Brushing it off, dismissive",
+   "Asking for confirmation",
+   "Stating matter-of-factly",
+   "Announcing excitedly"
+  ]
+ },
+ {
+  "trial_id": "cv2_093",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Is it scarier to keep your eyes closed or to have them open?"
+   },
+   {
+    "speaker": "B",
+    "text": "I think it's scarier to have them open."
+   },
+   {
+    "speaker": "A",
+    "text": "And see, I think it's scary to have them closed because I can't see what's coming."
+   },
+   {
+    "speaker": "B",
+    "text": "mm mm"
+   },
+   {
+    "speaker": "A",
+    "text": "Kind of like the fear of the unknown."
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "B",
+    "text": "But see, if you're on a roller coaster, you're not seeing the direction. You're not seeing how high you are and all that stuff."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Maybe I've never closed my eyes at a roller coaster."
+   },
+   {
+    "speaker": "B",
+    "text": "So, hmm."
+   },
+   {
+    "speaker": "B",
+    "text": "So then maybe, oh, so you like it then."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I do."
+   },
+   {
+    "speaker": "A",
+    "text": "I love it."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, you're crazy."
+   },
+   {
+    "speaker": "A",
+    "text": "I love it."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh my gosh."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I'm an adrenaline junkie."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I couldn't spit that out, could I?"
+   },
+   {
+    "speaker": "A",
+    "text": "I love it."
+   },
+   {
+    "speaker": "B",
+    "text": "So you would go parasailing."
+   }
+  ],
+  "context_clip": "05c99bab7981.opus",
+  "target_clip": "c2acb9663d95.opus",
+  "target_text": "No, not that high.",
+  "target_speaker": "A",
+  "options": [
+   "Disagreeing firmly",
+   "Pleading, begging",
+   "Warning urgently",
+   "Joking around"
+  ]
+ },
+ {
+  "trial_id": "cv2_094",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Um, yeah, I mean."
+   },
+   {
+    "speaker": "B",
+    "text": "[chuckles] Someone wrote. [inhales] Never mi-, uh, never mind."
+   },
+   {
+    "speaker": "A",
+    "text": "Never min-"
+   },
+   {
+    "speaker": "B",
+    "text": "[laughs] I won't I won't even I won't even say it. I'll I'll tell you after. [laughs]"
+   },
+   {
+    "speaker": "B",
+    "text": "[gasps] Oh, I watched the Hannah Montana twentieth anniversary."
+   },
+   {
+    "speaker": "A",
+    "text": "Wait, what did you, what did you think of it?"
+   },
+   {
+    "speaker": "B",
+    "text": "I thought it was so, like, interesting, but it was, like, uh, halfway through, I was like, I should just watch the original Hannah Montana movie, 'cause I was like, I'm not here for."
+   },
+   {
+    "speaker": "B",
+    "text": "I didn't want to like listen to them. Yeah, because it was, um, Alex Cooper and Miley Cyrus and they like take like a basically like they just go into like different like rooms and it's like a time capsule then they talk about like all the things that curated Hannah Montana."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "But I was like, oh, I think we should just watch the original Hannah Montana movie. But it was good if you want to like sit through and like listen to two people. Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay-"
+   }
+  ],
+  "context_clip": "c6c29c259e47.opus",
+  "target_clip": "0747d11be0d2.opus",
+  "target_text": "What I don't understand is why was Chappel roan on it?",
+  "target_speaker": "A",
+  "options": [
+   "Venting angrily",
+   "Asking a genuine question",
+   "Complaining, exasperated",
+   "Asking in disbelief"
+  ]
+ },
+ {
+  "trial_id": "cv2_095",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Los Angeles."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh."
+   },
+   {
+    "speaker": "A",
+    "text": "Those are the two best places for me. What about you?"
+   },
+   {
+    "speaker": "B",
+    "text": "Uhm,"
+   },
+   {
+    "speaker": "B",
+    "text": "I currently still enjoy living in New York. New York is pretty good."
+   },
+   {
+    "speaker": "A",
+    "text": "Ah! You are the second person I've talked to today that has lived in New York."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah?"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Wow."
+   },
+   {
+    "speaker": "A",
+    "text": "uhm"
+   },
+   {
+    "speaker": "A",
+    "text": "Hmm?"
+   },
+   {
+    "speaker": "B",
+    "text": "What do you enjoy about San Francisco?"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, no."
+   },
+   {
+    "speaker": "A",
+    "text": "uhm,"
+   },
+   {
+    "speaker": "A",
+    "text": "Los Angeles?"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, Los Angeles. Oh."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, Los Angeles and Las Vegas, but,"
+   },
+   {
+    "speaker": "A",
+    "text": "uhm"
+   },
+   {
+    "speaker": "A",
+    "text": "not being in snow."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, oh."
+   },
+   {
+    "speaker": "A",
+    "text": "That is literally the main thing."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, wow."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, the snow was terrible."
+   },
+   {
+    "speaker": "B",
+    "text": "Are you into herbs? Do you, like, collect,"
+   },
+   {
+    "speaker": "B",
+    "text": "like, herbs?"
+   }
+  ],
+  "context_clip": "85374f1f02f0.opus",
+  "target_clip": "ea8d3fb8cee7.opus",
+  "target_text": "Do I collect herbs?",
+  "target_speaker": "A",
+  "options": [
+   "Defensive, justifying oneself",
+   "Asking rhetorically",
+   "Asking for confirmation",
+   "Grossed out, protesting"
+  ]
+ },
+ {
+  "trial_id": "cv2_096",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yes, yes."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, absolutely."
+   },
+   {
+    "speaker": "A",
+    "text": "That's a good point."
+   },
+   {
+    "speaker": "A",
+    "text": "And then I was thinking privacy is an interesting one because, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "True."
+   },
+   {
+    "speaker": "B",
+    "text": "Because sometimes you put yourself out there too much and you're too vulnerable."
+   },
+   {
+    "speaker": "B",
+    "text": "You know, it's like that's something I've learned, too. Like I did not care about privacy, but now I'm seeing like it's it's important for my well-being, you know, my mental health, you know, not to be so."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Like on so many levels, on so many levels."
+   },
+   {
+    "speaker": "B",
+    "text": "So open."
+   },
+   {
+    "speaker": "A",
+    "text": "Like I'm seeing like this, I'm seeing privacy issue, not only interpersonally, like amongst, you know, when you're dealing with people like in day to day life, but even online, even."
+   },
+   {
+    "speaker": "A",
+    "text": "Obviously, like a greater, bigger picture of this whole privacy aspect is, you know, a lot of surveillance and a lot of issues, right?"
+   }
+  ],
+  "context_clip": "bc9b87f846e9.opus",
+  "target_clip": "cbc3cda9a3ad.opus",
+  "target_text": "But saying no, like, how does that affect privacy?",
+  "target_speaker": "A",
+  "options": [
+   "Asking in disbelief",
+   "Sarcastic",
+   "Complaining, exasperated",
+   "Thinking aloud"
+  ]
+ },
+ {
+  "trial_id": "cv2_097",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Yeah, yeah, yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "And so I created this image where."
+   },
+   {
+    "speaker": "B",
+    "text": "There's this person is drowning and has its arm coming up."
+   },
+   {
+    "speaker": "B",
+    "text": "And then there's the arm of Jesus coming from the sky down and grabbing the arm of this person."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, yes."
+   },
+   {
+    "speaker": "A",
+    "text": "Meeting, he's meeting you where you are."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, love it."
+   },
+   {
+    "speaker": "B",
+    "text": "So it's really cool."
+   },
+   {
+    "speaker": "B",
+    "text": "It's like such a powerful image. And I just, I'm like, I gotta, I gotta do t-shirts with that stuff. I just have to, it would be so beautiful."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, we got to wrap up our time, Sarah."
+   },
+   {
+    "speaker": "A",
+    "text": "It's time."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, sorry."
+   },
+   {
+    "speaker": "A",
+    "text": "It says, please wrap up."
+   },
+   {
+    "speaker": "A",
+    "text": "Hopefully we'll talk again, though."
+   },
+   {
+    "speaker": "B",
+    "text": "Thank you for the information, by the way."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, absolutely."
+   },
+   {
+    "speaker": "A",
+    "text": "Hope you find it useful."
+   }
+  ],
+  "context_clip": "be4844cee030.opus",
+  "target_clip": "721df06416e4.opus",
+  "target_text": "Oh, my God.",
+  "target_speaker": "A",
+  "options": [
+   "Complaining, exasperated",
+   "Surprised, astonished",
+   "Grossed out, protesting",
+   "Scared, alarmed"
+  ]
+ },
+ {
+  "trial_id": "cv2_098",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "And a lot of people don't know much about the western part of Massachusetts."
+   },
+   {
+    "speaker": "B",
+    "text": "No, everyone assumes Boston. I'm like, no, not that part."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "But I sure do love it."
+   },
+   {
+    "speaker": "A",
+    "text": "It is nice."
+   },
+   {
+    "speaker": "A",
+    "text": "I find it is like a nicer New York, right?"
+   },
+   {
+    "speaker": "A",
+    "text": "It's cleaner, nicer."
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean, I'm in a little bit more of like a slow towny kind of vibe than New York."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "B",
+    "text": "Because I lived in Brooklyn, but I like it. I needed something slow."
+   },
+   {
+    "speaker": "A",
+    "text": "Okay."
+   },
+   {
+    "speaker": "A",
+    "text": "Uh-huh."
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, it's good. That's good. I mean, definitely there's something about the New York pace."
+   },
+   {
+    "speaker": "A",
+    "text": "ahmm"
+   },
+   {
+    "speaker": "A",
+    "text": "But I think the boroughs of New York can also be calmer."
+   },
+   {
+    "speaker": "B",
+    "text": "Definitely depends on where you're going."
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, yes, yes."
+   },
+   {
+    "speaker": "B",
+    "text": "This has been a delightful conversation, and I will remember your list forever."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "928ca3eeed8d.opus",
+  "target_clip": "cfe17ccafb2c.opus",
+  "target_text": "Okay, thank you.",
+  "target_speaker": "A",
+  "options": [
+   "Sarcastic",
+   "Thanking warmly",
+   "Hesitant, unsure",
+   "Brushing it off, dismissive"
+  ]
+ },
+ {
+  "trial_id": "cv2_099",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Yeah, I like to love you. I like that too."
+   },
+   {
+    "speaker": "B",
+    "text": "I don't know why they call it trash fish."
+   },
+   {
+    "speaker": "B",
+    "text": "They say it's like a..."
+   },
+   {
+    "speaker": "B",
+    "text": "Not the best, but I love tilapia, actually."
+   },
+   {
+    "speaker": "B",
+    "text": "I really like it."
+   },
+   {
+    "speaker": "B",
+    "text": "Really, my salmon's my favorite."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, everybody says that."
+   },
+   {
+    "speaker": "A",
+    "text": "They love salmon."
+   },
+   {
+    "speaker": "B",
+    "text": "Salmon on the grill, like, it's the best."
+   },
+   {
+    "speaker": "B",
+    "text": "If you just sear it on both sides very lightly, you don't have to really, like, salmon, you don't have to cook all the way through."
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, it's so good."
+   },
+   {
+    "speaker": "B",
+    "text": "Like, some lemon garnish, you know."
+   },
+   {
+    "speaker": "B",
+    "text": "I love salmon."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "I saw on YouTube someone cooking salmon on a griddle, right?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, on a griddle or a grill, those are the best ways to cook it."
+   },
+   {
+    "speaker": "B",
+    "text": "I don't really like any other way."
+   },
+   {
+    "speaker": "A",
+    "text": "And they put lemon and what's that herb called?"
+   }
+  ],
+  "context_clip": "be34fe7e8801.opus",
+  "target_clip": "b9697e35df56.opus",
+  "target_text": "Parsley or basil.",
+  "target_speaker": "A",
+  "options": [
+   "Asking in disbelief",
+   "Insisting emphatically",
+   "Hesitant, unsure",
+   "Stating matter-of-factly"
+  ]
+ },
+ {
+  "trial_id": "cv2_100",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "There's probably a lot of sugar in that, isn't there?"
+   },
+   {
+    "speaker": "A",
+    "text": "Way."
+   },
+   {
+    "speaker": "A",
+    "text": "So much."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "No, you're just over there just completely wrecking yourself."
+   },
+   {
+    "speaker": "B",
+    "text": "You have no, yeah, you're like totally happy."
+   },
+   {
+    "speaker": "B",
+    "text": "Like, oh man, this is good."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, so did you ever drink, see, I haven't seen these recently, but growing up, my mom would drink Green River, and my sister and I liked Big Red."
+   },
+   {
+    "speaker": "A",
+    "text": "And Big Red was, yeah, it was like a..."
+   },
+   {
+    "speaker": "B",
+    "text": "Big Red."
+   },
+   {
+    "speaker": "A",
+    "text": "It was a cinnamon flavored drink."
+   },
+   {
+    "speaker": "A",
+    "text": "It was almost like you had like cinnamon gum, but it was a drink."
+   },
+   {
+    "speaker": "B",
+    "text": "I actually have heard of this, Big Red, but I've never actually seen it. I've never seen it."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "the"
+   },
+   {
+    "speaker": "B",
+    "text": "Is this like in the Big Red? Isn't that Southwest or Texas?"
+   },
+   {
+    "speaker": "B",
+    "text": "Big Red."
+   }
+  ],
+  "context_clip": "2edb244034e2.opus",
+  "target_clip": "37df5ecd10ee.opus",
+  "target_text": "No, see, it was, I've lived West Coast my entire life.",
+  "target_speaker": "A",
+  "options": [
+   "Defensive, justifying oneself",
+   "Complaining, exasperated",
+   "Sarcastic",
+   "Correcting someone"
+  ]
+ },
+ {
+  "trial_id": "cv2_101",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "Oh, yeah, of course."
+   },
+   {
+    "speaker": "B",
+    "text": "Hold on."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah"
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "But for this, it's just turning on the battery power."
+   },
+   {
+    "speaker": "B",
+    "text": "I'm sorry, the avionics. You don't really need the, I'm not the avionics, sorry, the master switch, which you don't really need, but you do need it for the fuel pump because it's an electric fuel pump."
+   },
+   {
+    "speaker": "B",
+    "text": "So you turn on the fuel pump and you set your fuel mixture to rich."
+   },
+   {
+    "speaker": "B",
+    "text": "And then you set your fuel selector, which is where the engine takes its fuel from."
+   },
+   {
+    "speaker": "B",
+    "text": "Set it to both, and then you switch the ignition to start."
+   },
+   {
+    "speaker": "A",
+    "text": "Do you like, so you obviously have studied this."
+   },
+   {
+    "speaker": "A",
+    "text": "um"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, yeah, yeah."
+   }
+  ],
+  "context_clip": "b2e8a9422709.opus",
+  "target_clip": "ad36631a1b20.opus",
+  "target_text": "Yeah, more in detail.",
+  "target_speaker": "A",
+  "options": [
+   "Acknowledging, just following along",
+   "Asking for confirmation",
+   "Demanding, ordering",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_102",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "And I'm, I'm assuming that that is actually a podcast."
+   },
+   {
+    "speaker": "A",
+    "text": "So he's always talking about how the world's going to end and we're all doomed with them."
+   },
+   {
+    "speaker": "A",
+    "text": "Asteroids and"
+   },
+   {
+    "speaker": "A",
+    "text": "uhmm"
+   },
+   {
+    "speaker": "A",
+    "text": "And, ahh"
+   },
+   {
+    "speaker": "A",
+    "text": "And global warming. We're all doomed, we're"
+   },
+   {
+    "speaker": "A",
+    "text": "Something's going to get us."
+   },
+   {
+    "speaker": "A",
+    "text": "and, I do kind of sort of follow the guy, but he's a little hokey, if you know what I mean."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Right."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "Because I find if you scroll through Facebook, they just randomly show up."
+   },
+   {
+    "speaker": "B",
+    "text": "but"
+   },
+   {
+    "speaker": "A",
+    "text": "And"
+   },
+   {
+    "speaker": "A",
+    "text": "And depending on how patient you are with Facebook, I. I can sit back and watch them. Buy, they, they , get really honky"
+   },
+   {
+    "speaker": "B",
+    "text": "well, I didn't know that there were any"
+   },
+   {
+    "speaker": "B",
+    "text": "ahhh"
+   },
+   {
+    "speaker": "B",
+    "text": "podcasts on Facebook. I haven't been on Facebook for a minute."
+   }
+  ],
+  "context_clip": "b704e16ff141.opus",
+  "target_clip": "afac67e736a6.opus",
+  "target_text": "Yeah, but I mean, you're not missing anything.",
+  "target_speaker": "A",
+  "options": [
+   "Reassuring, comforting",
+   "Brushing it off, dismissive",
+   "Sarcastic",
+   "Insisting emphatically"
+  ]
+ },
+ {
+  "trial_id": "cv2_103",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "A",
+    "text": "And they're not cheap either."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "They're not at all."
+   },
+   {
+    "speaker": "A",
+    "text": "No, they are not cheap. They are out of there. They're very expensive."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "I remember I went to my mechanic and they said they recommended that I do an alignment."
+   },
+   {
+    "speaker": "A",
+    "text": "Mm-hmm."
+   },
+   {
+    "speaker": "B",
+    "text": "And they told me I got to pay $800 and something."
+   },
+   {
+    "speaker": "B",
+    "text": "I was like, what the hell is that?"
+   },
+   {
+    "speaker": "B",
+    "text": "I'm not paying that much, no."
+   },
+   {
+    "speaker": "A",
+    "text": "For an alignment?"
+   },
+   {
+    "speaker": "A",
+    "text": "$800?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Because my car is kind of old, you know."
+   },
+   {
+    "speaker": "B",
+    "text": "So."
+   },
+   {
+    "speaker": "B",
+    "text": "It's a used car."
+   },
+   {
+    "speaker": "A",
+    "text": "Right, right."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   },
+   {
+    "speaker": "A",
+    "text": "But still, 800?"
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah."
+   }
+  ],
+  "context_clip": "35cfb2bdab95.opus",
+  "target_clip": "e240fb76497d.opus",
+  "target_text": "That's a lot.",
+  "target_speaker": "A",
+  "options": [
+   "Sympathising",
+   "Stating matter-of-factly",
+   "Surprised, astonished",
+   "Sarcastic"
+  ]
+ },
+ {
+  "trial_id": "cv2_104",
+  "axis": "ci",
+  "context": [
+   {
+    "speaker": "B",
+    "text": "um"
+   },
+   {
+    "speaker": "B",
+    "text": "And then I started feeling like kind of like, I don't know, I wouldn't say like the weight of the world on my shoulder or anything like that."
+   },
+   {
+    "speaker": "B",
+    "text": "I mean, it's important, but not to that extent."
+   },
+   {
+    "speaker": "B",
+    "text": "But I did start to feel a little bit of stress. And then what I did to, you know, remain calm, I took some Tylenol and, you know, I just say a prayer. And, you know, if it's meant to be, it's meant to be."
+   },
+   {
+    "speaker": "B",
+    "text": "And then I passed my road test and I got my license."
+   },
+   {
+    "speaker": "A",
+    "text": "Amen. That's what's up."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, thank you, man. Appreciate it."
+   },
+   {
+    "speaker": "A",
+    "text": "That's cool."
+   },
+   {
+    "speaker": "B",
+    "text": "Yeah, because I was like, man, like people in my neighborhood have cars and they're driving. I was like..."
+   },
+   {
+    "speaker": "B",
+    "text": "I was like, I want to be one of those people."
+   },
+   {
+    "speaker": "A",
+    "text": "Yeah, I know that feeling."
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, yes. I mean, there's nothing wrong with taking the bus."
+   },
+   {
+    "speaker": "B",
+    "text": "You know, I mean, there's nothing wrong with taking the bus or taking a ride share, but I kind of like, I like to have my own freedom, you know?"
+   },
+   {
+    "speaker": "A",
+    "text": "Exactly. Yeah."
+   }
+  ],
+  "context_clip": "68982d13c69f.opus",
+  "target_clip": "09d2798f7a2f.opus",
+  "target_text": "Kind of whenever you want type of thing.",
+  "target_speaker": "A",
+  "options": [
+   "Asking for confirmation",
+   "Sarcastic",
+   "Complaining, exasperated",
+   "Acknowledging, just following along"
+  ]
+ }
+]
